@@ -28,5 +28,6 @@
   "item.geckolib.wolf_armor_boots": "Ботинки из волчьей брони",
   "item.geckolib.wolf_armor_chestplate": "Нагрудник из волчьей брони",
   "item.geckolib.wolf_armor_helmet": "Шлем из волчьей брони",
-  "item.geckolib.wolf_armor_leggings": "Поножи из волчьей брони"
+  "item.geckolib.wolf_armor_leggings": "Поножи из волчьей брони",
+  "itemGroup.geckolib.geckolib_examples": "Примеры GeckoLib"
 }

@@ -104,5 +104,21 @@
   "item.lethality.virentium_bafs": "BAFS вирентия",
   "item.lethality.void_bafs": "BAFS пустоты",
   "item.lethality.warden_spine": "Хребет Хранителя",
-  "item.lethality.wooden_bafs": "Деревянный BAFS"
+  "item.lethality.wooden_bafs": "Деревянный BAFS",
+  "tooltip.lethality.ultra_sos.advanced2": "§e -При каждой атаке кусает из-за вашей спины§e.",
+  "tooltip.lethality.ultra_sos.tooltip": "§8« Dame cuatro de asada, ocho al pastor... »",
+  "tooltip.lethality.vehemence.advanced1": "§6При взмахе",
+  "tooltip.lethality.vehemence.advanced2": "§e -Выпускает адские снаряды, которые взрываются при попадании во врага.§e",
+  "tooltip.lethality.vehemence.advanced3": "§6При попадании",
+  "tooltip.lethality.vehemence.advanced4": "§e -Накладывает 5 зарядов §cОгненного проклятия §eна 5 сек.§e",
+  "tooltip.lethality.vehemence.advanced5": "§e -Накладывает 4 заряда §5Запятнанного бедствия §eна 3 сек.§e",
+  "tooltip.lethality.vehemence.tooltip": "§4Стадия III. Прозрение\n§8« Настал конец.\nВедьма и пророчество\nВершат судьбы, и на кону весь мир.\nКто восстанет\nИз пепла бедствия?\nЧем кончится сказание, в котором сплелись эти легенды?.. »",
+  "tooltip.lethality.violence.advanced1": "§6При попадании",
+  "tooltip.lethality.violence.advanced2": "§e -Бьёт дважды и накладывает 5 зарядов §cОгненного проклятия §eна 5 сек.§e",
+  "tooltip.lethality.violence.advanced3": "§e -Накладывает 4 заряда §5Запятнанного бедствия §eна 3 сек.§e",
+  "tooltip.lethality.violence.tooltip": "§4Стадия I. Скорбь.\n§8« Больше сдерживаться незачем.\nОни сами пожелают смерти.\nОни считали себя непобедимыми,\nНо ты разглядел их пустую ложь.\nТы видел, как далеко они зашли,\nКак много жизней отняли.\nТы с радостью разорвёшь их на части,\nПрежде чем они снова начнут убивать... »",
+  "tooltip.lethality.warden_spine.advanced1": "§6Пассивный эффект",
+  "tooltip.lethality.warden_spine.advanced2": "§e -Движущиеся враги в радиусе 50 блоков от вас становятся видимыми§e.",
+  "tooltip.lethality.warden_spine.tooltip": "§8« У меня нет глаз, но я должен видеть. »",
+  "tooltip.lethality.wip_warning": "§7Эти предметы ещё в разработке."
 }

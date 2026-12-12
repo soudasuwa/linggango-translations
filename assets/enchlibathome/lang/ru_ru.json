@@ -2,5 +2,15 @@
   "block.enchlibathome.ender_library": "Александрийская библиотека",
   "block.enchlibathome.library": "Библиотека чар",
   "enchantment.level.16": "XVI",
-  "enchantment.level.31": "XXXI"
+  "enchantment.level.31": "XXXI",
+  "enchlibathome.ench.library": "Библиотека чар",
+  "info.enchlibathome.library": "Библиотека чар хранит чары. Вставьте зачарованную книгу, чтобы поместить их в библиотеку. ЛКМ по чарам извлекает один уровень. Щелчок с Shift извлекает максимально доступный уровень.",
+  "itemGroup.enchlibathome": "Библиотека чар на дому",
+  "tooltip.enchlib.capacity": "Предел уровней: %s",
+  "tooltip.enchlib.cost": "Стоимость в очках: %s",
+  "tooltip.enchlib.extracting": "Извлечение уровня %s",
+  "tooltip.enchlib.item": "Хранится чар: %d.",
+  "tooltip.enchlib.max_lvl": "Максимальный доступный уровень: %s",
+  "tooltip.enchlib.points": "Накоплено очков: %s/%s",
+  "tooltip.enchlib.unavailable": "Следующий уровень недоступен"
 }

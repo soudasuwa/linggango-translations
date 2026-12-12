@@ -1,0 +1,14 @@
+{
+  "argument.flywheel_backend.id.unknown": "Неизвестный модуль отрисовки «%s»",
+  "command.flywheel.backend.get": "Текущий модуль отрисовки Flywheel: «%s»",
+  "command.flywheel.backend.set": "Flywheel теперь использует модуль отрисовки «%s»",
+  "command.flywheel.backend.set.unavailable": "Запрошенный модуль отрисовки «%s» недоступен",
+  "command.flywheel.limit_updates.get.off": "Ограничение обновлений сейчас выключено",
+  "command.flywheel.limit_updates.get.on": "Ограничение обновлений сейчас включено",
+  "command.flywheel.limit_updates.set.off": "Ограничение обновлений выключено",
+  "command.flywheel.limit_updates.set.on": "Ограничение обновлений включено",
+  "command.flywheel.use_light_directions.get.off": "Направления освещения не учитываются",
+  "command.flywheel.use_light_directions.get.on": "Направления освещения учитываются",
+  "command.flywheel.use_light_directions.set.off": "Учёт направлений освещения выключен",
+  "command.flywheel.use_light_directions.set.on": "Учёт направлений освещения включён"
+}

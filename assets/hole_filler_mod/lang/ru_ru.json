@@ -11,5 +11,6 @@
   "item.hole_filler_mod.throwable_hole_filler_lava": "Заполнитель ям — лава",
   "item.hole_filler_mod.throwable_hole_filler_light": "Заполнитель ям — светлый",
   "item.hole_filler_mod.throwable_hole_filler_smart": "Заполнитель ям — умный",
-  "item.hole_filler_mod.throwable_hole_filler_water": "Заполнитель ям — вода"
+  "item.hole_filler_mod.throwable_hole_filler_water": "Заполнитель ям — вода",
+  "item_group.hole_filler_mod.tab": "Заполнитель ям"
 }

@@ -1,7 +1,27 @@
 {
   "block.dungeonsdelight.stained_lantern": "Окрашенный фонарь",
   "block.dungeonsdelight.wormroot_tendrils": "Усики корнекрута",
+  "dungeonsdelight.advancement.break_bubblegunk": "…А жвачка уже кончилась",
+  "dungeonsdelight.advancement.break_bubblegunk.desc": "Целиком съешьте пузырчатую жижу, гнилую массу, которая утоляет голод",
+  "dungeonsdelight.advancement.feed_wormouth": "КОРМИТЕ НАС, И МЫ ВЫРАСТЕМ",
+  "dungeonsdelight.advancement.feed_wormouth.desc": "Покормите черверот и дождитесь, пока он выплюнет награду",
+  "dungeonsdelight.advancement.slime_food_not_consumed": "Опасность удушья",
+  "dungeonsdelight.advancement.slime_food_not_consumed.desc": "Слизистая еда может выскочить обратно из желудка и остаться несъеденной",
+  "dungeonsdelight.advancement.use_gunk_arrow": "Загрязнение воздуха",
+  "dungeonsdelight.advancement.use_gunk_arrow.desc": "Попадите во что-нибудь липкой стрелой",
+  "dungeonsdelight.advancement.use_gunk_arrow_on_monster_yam": "Септик",
+  "dungeonsdelight.advancement.use_gunk_arrow_on_monster_yam.desc": "Попадите липкой стрелой в чудовищный батат, чтобы на него напала собственная орда",
+  "dungeonsdelight.raw_creeper": "%1$s сгорает изнутри",
+  "dungeonsdelight.tooltip.gunk_arrow": "Не наносит урона, но привлекает нежить к поражённой цели",
   "item.dungeonsdelight.rubaboo": "Рубабу",
   "item.dungeonsdelight.wormwood_boat": "Лодка из полыни",
-  "item.dungeonsdelight.wormwood_chest_boat": "Грузовая лодка из полыни"
+  "item.dungeonsdelight.wormwood_chest_boat": "Грузовая лодка из полыни",
+  "yapping_tooltips.block.dungeonsdelight.stained_lantern.desc": "Не путайте с живыми фонарями!",
+  "yapping_tooltips.block.dungeonsdelight.wormroot_mouth.desc": "Кажется, он пробует вас на вкус, пока вы держите его в руке",
+  "yapping_tooltips.item.dungeonsdelight.fiery_cleaver.desc": "Раскалённый клинок. Пора резать и кромсать!",
+  "yapping_tooltips.item.dungeonsdelight.fiery_knife.desc": "Раскалённый клинок. Пора резать и кромсать!",
+  "yapping_tooltips.item.dungeonsdelight.rubaboo.desc": "Кусочки пряного мяса и сладкие ингредиенты шевелятся в миске",
+  "yapping_tooltips.item.dungeonsdelight.silverfish_and_chips.desc": "Сочащаяся слизь и картофельные хлопья прикрывают кусочки чешуйниц",
+  "yapping_tooltips.item.dungeonsdelight.wormwood_boat.desc": "«Отправимся за семь морей!»",
+  "yapping_tooltips.item.dungeonsdelight.wormwood_chest_boat.desc": "Может перевозить вещи вместо одного пассажира"
 }

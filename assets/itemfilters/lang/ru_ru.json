@@ -1,0 +1,10 @@
+{
+  "itemfilters.help_text.damage": "Износ предмета\n▶ Можно указать оператор сравнения, например \"<10\" или \">=5\"\n и при желании процент, например \">50%\"",
+  "itemfilters.help_text.filter": "Фильтр (ПКМ, чтобы очистить)",
+  "itemfilters.help_text.max_count": "Максимальный размер стопки\n▶ Можно указать оператор сравнения, например \"<64\" или \">=16\"",
+  "itemfilters.help_text.nbt": "Строка NBT\n▶ Например, { text:\"hello\", value: 1, active: true }",
+  "itemfilters.help_text.regex": "Регулярное выражение\n Сопоставляется с ID предмета\n▶ Например, \"^minecraft:\" подходит всем предметам из обычной игры",
+  "itemfilters.help_text.variants": "Tab, колесо мыши, стрелки вверх и вниз: переместить выделение\nEnter: выбрать выделенное",
+  "itemfilters.help_text.weak_nbt": "Строка NBT с частичным совпадением\n▶ Например, { text:\"hello\", value: 1, active: true }\n▶ Проверяются только указанные поля NBT (остальные поля предмета пропускаются)",
+  "itemfilters.variants": "Варианты [%d]"
+}

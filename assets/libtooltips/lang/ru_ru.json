@@ -1,0 +1,23 @@
+{
+  "key.category.libtooltips.libtooltips": "LibTooltips",
+  "key.libtooltips.expand": "Развернуть подсказку",
+  "libtooltips.configuration.default_color": "Цвет описания",
+  "libtooltips.configuration.default_color.tooltip": "Основной цвет подсказки. Укажите цвет целым числом (можно воспользоваться онлайн-палитрой).",
+  "libtooltips.configuration.enable_tooltips": "Включить подсказки",
+  "libtooltips.configuration.line_after": "Пустая строка после",
+  "libtooltips.configuration.line_after.tooltip": "Добавляет пустую строку ПОСЛЕ описания",
+  "libtooltips.configuration.line_before": "Пустая строка перед",
+  "libtooltips.configuration.line_before.tooltip": "Добавляет пустую строку ПЕРЕД описанием, ПОСЛЕ [shift]",
+  "libtooltips.configuration.title": "Настройки LibTooltips",
+  "tooltip.always.namespace.path.0": "Эта подсказка видна всегда!",
+  "tooltip.libtooltips.generic.empty": "",
+  "tooltip.libtooltips.generic.shift_down": "§7⏫ [<ltkeybind>keybind=key.libtooltips.expand;§7</ltkeybind>§7] ⏫",
+  "tooltip.libtooltips.generic.shift_up": "§7⏬ [<ltkeybind>keybind=key.libtooltips.expand;§7</ltkeybind>§7] ⏬",
+  "tooltip.namespace.path.0": "Какая нарядная <ltrgb>радужная</ltrgb> подсказка!",
+  "tooltip.namespace.path.1": "Смотрите, в ней даже может быть несколько строк",
+  "tooltip.namespace.path.2": "Чтобы избежать конфликтов с другими API обработки текста,",
+  "tooltip.namespace.path.3": "лучше давать тегам уникальные имена, например 'ltrgb' вместо 'rgb'",
+  "tooltip.namespace.path.4": "hide",
+  "tooltip.namespace.path.5": "Значение 'hide' скрывает все последующие строки.",
+  "tooltip.namespace.path.6": "Это полезно, когда в переводе меньше строк, чем в исходном тексте."
+}

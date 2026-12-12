@@ -1,0 +1,12 @@
+{
+  "linggango_kinetic.button": "Арендовать сервер",
+  "linggango_kinetic.card.action": "Получить сервер",
+  "linggango_kinetic.card.dismiss": "Скрыть до перезапуска",
+  "linggango_kinetic.config.bad_link": "Ссылка должна начинаться с https://",
+  "linggango_kinetic.config.heading": "Заголовок карточки",
+  "linggango_kinetic.config.link": "Ссылка",
+  "linggango_kinetic.config.show_button": "Показывать кнопку",
+  "linggango_kinetic.config.show_card": "Показывать карточку",
+  "linggango_kinetic.config.taglines": "Слоганы (разделитель |)",
+  "linggango_kinetic.config.title": "Интеграция Linggango Kinetic"
+}

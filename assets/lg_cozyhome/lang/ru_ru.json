@@ -36,5 +36,6 @@
   "block.lg_cozyhome.stump_chair": "Стул-пень",
   "block.lg_cozyhome.tent": "Палатка",
   "block.lg_cozyhome.warped_bench": "Скамья из искажённого дерева",
-  "block.lg_cozyhome.warped_mirror_stand": "Подставка для зеркала из искажённого дерева"
+  "block.lg_cozyhome.warped_mirror_stand": "Подставка для зеркала из искажённого дерева",
+  "tooltip.lg_cozyhome.interact_with_empty_hand": "Взаимодействие пустой рукой:"
 }

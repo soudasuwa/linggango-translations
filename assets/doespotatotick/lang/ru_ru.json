@@ -1,0 +1,11 @@
+{
+  "doespotatotick.page": "DPT",
+  "doespotatotick.skip.shoot": "Всегда отображать сущности при использовании метательного оружия",
+  "doespotatotick.skip.shoot.tooltip": "Параметр «Не отображать необновляемые сущности» не действует, пока вы используете или заряжаете лук, арбалет, трезубец или другое метательное оружие из модов.",
+  "doespotatotick.skip.untickable": "Не отображать необновляемые сущности",
+  "doespotatotick.skip.untickable.tooltip": "Клиент не отображает сущности, обновление которых приостановил Does Potato Tick.",
+  "doespotatotick.warn.both.present": "На сервере установлен Does Potato Tick. Если ферма мобов перестаёт работать, когда вы уходите далеко, попробуйте заявить права на её чанки через FTB Chunks или Open Parties And Claims. Сообщение можно отключить в настройках Does Potato Tick.",
+  "doespotatotick.warn.ftbchunks.present": "На сервере установлен Does Potato Tick. Если ферма мобов перестаёт работать, когда вы уходите далеко, попробуйте заявить права на её чанки через FTB Chunks. Сообщение можно отключить в настройках Does Potato Tick.",
+  "doespotatotick.warn.notfound": "Установлен Does Potato Tick, но нет ни FTB Chunks, ни Open Parties And Claims. Если ферма мобов перестаёт работать, когда вы уходите далеко, попробуйте установить один из этих модов и заявить права на её чанки. Сообщение можно отключить в настройках Does Potato Tick.",
+  "doespotatotick.warn.openpartiesandclaims.present": "На сервере установлен Does Potato Tick. Если ферма мобов перестаёт работать, когда вы уходите далеко, попробуйте заявить права на её чанки через Open Parties And Claims. Сообщение можно отключить в настройках Does Potato Tick."
+}

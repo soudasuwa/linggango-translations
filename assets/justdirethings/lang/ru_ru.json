@@ -1,5 +1,12 @@
 {
   "block.justdirethings.inventoryholder": "Хранитель инвентаря",
   "entity.justdirethings.creature_catcher": "Ловец существ",
-  "entity.justdirethings.justdire_area_effect_cloud": "Облако эффекта JustDire"
+  "entity.justdirethings.justdire_area_effect_cloud": "Облако эффекта JustDire",
+  "itemGroup.net.minecraftforge.registries.RegistryObject@bbfd5520": "Just Dire Things",
+  "justdirethings.flight.detailtext": "Полёт как в творческом режиме",
+  "justdirethings.mindfog.flavortext": "Тише, тише!",
+  "justdirethings.paradox.snapshot_accepted": "Снимок сохранён: %d блоков, %d сущностей",
+  "justdirethings.polymorphblacklisted": "Эта сущность в чёрном списке. Жезл превращения не может её создать",
+  "justdirethings.polymorphsuccess": "Превращение в: %s",
+  "justdirethings.screen.empty": "Пусто"
 }

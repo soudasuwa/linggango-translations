@@ -101,5 +101,22 @@
   "item.minecraft.tipped_arrow.effect.long_run_bow": "Стрела бегущего лучника",
   "item.minecraft.tipped_arrow.effect.quick_pull": "Стрела быстрой натяжки",
   "item.minecraft.tipped_arrow.effect.run_bow": "Стрела бегущего лучника",
-  "item.minecraft.tipped_arrow.effect.strong_quick_pull": "Стрела быстрой натяжки"
+  "item.minecraft.tipped_arrow.effect.strong_quick_pull": "Стрела быстрой натяжки",
+  "upgrade.l2archery.glowing": "Свечение",
+  "upgrade.l2archery.harm": "Урон",
+  "upgrade.l2archery.heal": "Исцеление",
+  "upgrade.l2archery.levitate": "Подъём",
+  "upgrade.l2archery.levitation": "Левитация",
+  "upgrade.l2archery.magnify_x2": "Увеличение ×2",
+  "upgrade.l2archery.magnify_x4": "Увеличение ×4",
+  "upgrade.l2archery.magnify_x8": "Увеличение ×8",
+  "upgrade.l2archery.poison": "Отравление",
+  "upgrade.l2archery.punch": "Откидывание",
+  "upgrade.l2archery.railgun": "Рельсотрон",
+  "upgrade.l2archery.slowness": "Замедление",
+  "upgrade.l2archery.soul_fire": "Огонь душ",
+  "upgrade.l2archery.super_damage": "Сверхурон",
+  "upgrade.l2archery.void": "Пустота",
+  "upgrade.l2archery.weak": "Слабость",
+  "upgrade.l2archery.wither": "Иссушение"
 }

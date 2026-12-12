@@ -1,0 +1,16 @@
+{
+  "modifier.difficulty_enhancement_ftbe.no_back.description": "Команда /back отключена.",
+  "modifier.difficulty_enhancement_ftbe.no_back.name": "Без возврата",
+  "modifier.difficulty_enhancement_ftbe.no_home.description": "Команды /home и /sethome отключены.",
+  "modifier.difficulty_enhancement_ftbe.no_home.name": "Нет пути домой",
+  "modifier.difficulty_enhancement_ftbe.no_remote_ender_chest.description": "Команда /enderchest отключена. Установленные сундуки Края по-прежнему работают.",
+  "modifier.difficulty_enhancement_ftbe.no_remote_ender_chest.name": "Бери сундук с собой",
+  "modifier.difficulty_enhancement_ftbe.no_rtp.description": "Команда /rtp отключена.",
+  "modifier.difficulty_enhancement_ftbe.no_rtp.name": "Без скитаний",
+  "modifier.difficulty_enhancement_ftbe.no_tpa.description": "Команды /tpa, /tpahere и /tpaccept отключены.",
+  "modifier.difficulty_enhancement_ftbe.no_tpa.name": "Сам по себе",
+  "modifier.difficulty_enhancement_ftbe.no_warp.description": "Команды /warp и /setwarp отключены.",
+  "modifier.difficulty_enhancement_ftbe.no_warp.name": "Без точек перемещения",
+  "modifier.difficulty_enhancement_ftbe.slow_travel.description": "Увеличенная перезарядка телепортации: /rtp 150 с, /back 60 с, /tpa, /home и /warp 30 с.",
+  "modifier.difficulty_enhancement_ftbe.slow_travel.name": "Медленные путешествия"
+}

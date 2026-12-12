@@ -1,0 +1,18 @@
+{
+  "ftbchunks.piston_protection": "Защита от поршней",
+  "ftbchunks.piston_protection.tooltip": "Поршни не могут толкать или тянуть блоки через границу территорий разных команд, кроме случаев, когда блок входит в территорию или выходит из неё и там установлен режим изменения блоков «Общий доступ».\nЕсли параметр 'disable_protection' установлен в true, эта настройка не действует.",
+  "ftbchunks.team_prop_defaults": "Настройки команды по умолчанию",
+  "ftbchunks.team_prop_defaults.def_allow_explosions": "Разрешить урон от взрывов",
+  "ftbchunks.team_prop_defaults.def_block_edit": "Режим изменения блоков",
+  "ftbchunks.team_prop_defaults.def_block_edit_interact": "Режим изменения и использования блоков",
+  "ftbchunks.team_prop_defaults.def_block_interact": "Режим использования блоков",
+  "ftbchunks.team_prop_defaults.def_claim_visibility": "Видимость территорий",
+  "ftbchunks.team_prop_defaults.def_entity_attack": "Режим атаки неживых сущностей",
+  "ftbchunks.team_prop_defaults.def_entity_interact": "Режим взаимодействия с сущностями",
+  "ftbchunks.team_prop_defaults.def_fake_player_ids": "Разрешить имитации игроков по ID",
+  "ftbchunks.team_prop_defaults.def_fake_players": "Разрешить все имитации игроков",
+  "ftbchunks.team_prop_defaults.def_mob_griefing": "Разрешить мобам разрушать блоки",
+  "ftbchunks.team_prop_defaults.def_named_fake_players": "Именованные имитации игроков",
+  "ftbchunks.team_prop_defaults.def_player_visibility": "Видимость местоположения",
+  "ftbchunks.team_prop_defaults.def_pvp": "Разрешить бои между игроками"
+}

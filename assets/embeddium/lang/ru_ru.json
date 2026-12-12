@@ -1,0 +1,20 @@
+{
+  "embeddium.conflicting_mod": "Emberbium обнаружил моды, которые могут вызывать проблемы с отображением или сбои. Их рекомендуется удалить. Список приведён ниже.",
+  "embeddium.conflicting_mod_list": "[{2}]",
+  "embeddium.options.added_by_mod_string": "Добавлено модом: %s",
+  "embeddium.options.chunk_fade_in.name": "Плавное появление чанков",
+  "embeddium.options.chunk_fade_in.tooltip": "Новые чанки быстро выступают из тумана. Чанки, для которых переход уже завершён, не требуют дополнительных ресурсов.\n\nПри активном наборе шейдеров эффект отключён.",
+  "embeddium.options.chunk_fade_in_duration.name": "Длительность появления чанков",
+  "embeddium.options.chunk_fade_in_duration.tooltip": "Сколько времени занимает переход при включённом плавном появлении чанков.",
+  "embeddium.options.chunk_fade_in_duration.value": "%s мс",
+  "embeddium.options.fullscreen.resolution.tooltip": "Задаёт разрешение игры в полноэкранном режиме.",
+  "embeddium.options.menu_animations.name": "Анимации меню",
+  "embeddium.options.menu_animations.tooltip": "Если включить этот параметр, плавные анимации меню отключатся.",
+  "embeddium.options.use_hidden_block_skip.name": "Пропуск скрытых блоков при построении сетки",
+  "embeddium.options.use_hidden_block_skip.tooltip": "Emberbium пропускает построение моделей блоков, все шесть граней которых закрыты соседними блоками.",
+  "embeddium.options.use_quad_normals_for_lighting.name": "Точное затенение граней",
+  "embeddium.options.use_quad_normals_for_lighting.tooltip": "Emberbium затеняет грани блоков из модов по их фактическому направлению, без привязки к осям. Это может улучшить освещение, когда экспериментальное освещение Forge отключено, как и рекомендуется для лучшей производительности.\n\nПри включённом экспериментальном освещении параметр не действует.",
+  "embeddium.options.use_render_pass_optimization.name": "Оптимизация проходов отрисовки",
+  "embeddium.options.use_render_pass_optimization.tooltip": "Emberbium находит грани моделей, отмеченные как прозрачные или полупрозрачные, хотя их текстуры непрозрачны или полностью прозрачны, и выбирает для них более подходящий проход отрисовки.\n\nПри активном наборе шейдеров оптимизация не действует.",
+  "embeddium.search_bar_empty": "Поиск настроек..."
+}

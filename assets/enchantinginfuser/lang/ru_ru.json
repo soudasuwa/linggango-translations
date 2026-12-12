@@ -1,5 +1,12 @@
 {
   "block.enchantinginfuser.description.choose": "Выберите чары для снаряжения.",
   "block.enchantinginfuser.description.chooseAndModify": "Выбирайте, меняйте и снимайте чары с вашего снаряжения.",
-  "block.enchantinginfuser.description.repair": "Ремонтируйте снаряжение за уровни."
+  "block.enchantinginfuser.description.repair": "Ремонтируйте снаряжение за уровни.",
+  "gui.enchantinginfuser.tooltip.change": "%s -> %s",
+  "gui.enchantinginfuser.tooltip.current_enchanting_power": "Текущее значение (%s): %s / %s",
+  "gui.enchantinginfuser.tooltip.durability": "Прочность: %s",
+  "gui.enchantinginfuser.tooltip.enchanting_power.hint": "Поставьте больше книжных полок квадратом вокруг чародейского устройства, максимум в два яруса.",
+  "gui.enchantinginfuser.tooltip.lowPower1": "Для дальнейшего повышения уровня этих чар нужно более мощное чародейское устройство.",
+  "gui.enchantinginfuser.tooltip.lowPower2": "Для изменения уровня этих чар нужно более мощное чародейское устройство.",
+  "gui.enchantinginfuser.tooltip.points": "Получить очки опыта"
 }

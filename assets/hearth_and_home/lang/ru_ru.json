@@ -307,5 +307,8 @@
   "block.hearth_and_home.yellow_terracotta_bricks": "Жёлтые терракотовые кирпичи",
   "block.hearth_and_home.yellow_terracotta_mosaic": "Жёлтая терракотовая мозаика",
   "block.hearth_and_home.yellow_tile_slab": "Плита из жёлтой плитки",
-  "block.hearth_and_home.yellow_tiles": "Жёлтая плитка"
+  "block.hearth_and_home.yellow_tiles": "Жёлтая плитка",
+  "hnh.subtitles.block.chimney.crackle": "Потрескивание дымохода",
+  "item_group.hearth_and_home.tab": "Hearth & Home",
+  "item_group.hnh": "Hearth & Home"
 }

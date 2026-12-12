@@ -12,5 +12,6 @@
   "item.igleelib.smithing_template.iglium_upgrade.additions_slot_description": "Добавьте алмаз, плачущий обсидиан, стержень ифрита или осколок блейза",
   "item.igleelib.smithing_template.iglium_upgrade.applies_to": "Незеритовый слиток",
   "item.igleelib.smithing_template.iglium_upgrade.base_slot_description": "Добавьте незеритовый слиток",
-  "item.igleelib.smithing_template.iglium_upgrade.ingredients": "Алмаз, плачущий обсидиан, стержень ифрита, осколок блейза"
+  "item.igleelib.smithing_template.iglium_upgrade.ingredients": "Алмаз, плачущий обсидиан, стержень ифрита, осколок блейза",
+  "itemGroup.igleelib.base": "Iglee's Library"
 }

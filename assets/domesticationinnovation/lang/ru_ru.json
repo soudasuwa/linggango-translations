@@ -1,5 +1,6 @@
 {
   "block.domesticationinnovation.wayward_lantern": "Заблудший фонарь",
+  "domesticationinnovation.sound.subtitle.blazing_protection": "Полоса пламени исчезает",
   "enchantment.domesticationinnovation.blazing_protection": "Защита пламени",
   "enchantment.domesticationinnovation.blazing_protection.desc": "Питомца защищают от урона 2 огненные полосы за уровень. Они отбрасывают атакующих и поджигают их.",
   "enchantment.domesticationinnovation.healing_aura": "Аура исцеления",
@@ -12,5 +13,6 @@
   "enchantment.domesticationinnovation.rejuvenation.desc": "Получив урон, питомец может поглощать сферы опыта, чтобы исцелиться.",
   "enchantment.domesticationinnovation.tethered_teleport": "Телепортация на привязи",
   "enchantment.domesticationinnovation.tethered_teleport.desc": "Питомец телепортируется к хозяину, даже между измерениями.",
-  "entity.domesticationinnovation.psychic_wall": "Психическая стена"
+  "entity.domesticationinnovation.psychic_wall": "Психическая стена",
+  "message.domesticationinnovation.wayward_lantern_return": "%s находит дорогу к ближайшему заблудшему фонарю"
 }

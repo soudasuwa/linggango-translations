@@ -1,4 +1,13 @@
 {
+  "biome.ars_elemental.blazing_forest": "Пылающий лес",
+  "biome.ars_elemental.cascading_forest": "Каскадный лес",
+  "biome.ars_elemental.flashing_forest": "Сверкающий лес",
+  "biome.ars_elemental.flourishing_forest": "Цветущий лес",
+  "biome.hexerei.willow_swamp": "Ивовое болото",
+  "biome.netherexp.sorrowsquash_pastures": "Пастбища тыквы скорби",
+  "biome.nullscape.crystal_peaks": "Хрустальные пики",
+  "biome.nullscape.shadowlands": "Земли теней",
+  "biome.nullscape.void_barrens": "Пустоши пустоты",
   "trait.l2hostility.ragnarok.desc": "При попадании случайно выбирает %s предметов снаряжения и запечатывает их на %ss. Карман восстановления снимет печать.",
   "trait.l2hostility.repelling.desc": "Моб отталкивает враждебных ему существ в радиусе %s блоков."
 }

@@ -1,4 +1,15 @@
 {
+  "chat.wireless_added": "Добавлено в список: X: %s, Y: %s, Z: %s",
+  "chat.wireless_advanced_duplicate": "§4Этот соединитель уже добавлен",
+  "chat.wireless_advanced_queue_limit": "В очереди не может быть больше %s записей",
+  "gui.expatternprovider.precise_export_bus.batch": "Выдача партиями",
+  "gui.expatternprovider.precise_export_bus.exact": "Точное количество",
   "item.expatternprovider.wireless_advanced_tool": "Комплект расширенной беспроводной настройки ME",
-  "item.expatternprovider.wireless_ex_ct": "Беспроводной терминал создания с расширенной сетью"
+  "item.expatternprovider.wireless_ex_ct": "Беспроводной терминал создания с расширенной сетью",
+  "key.ae2.wireless_ex_crafting_terminal": "Открыть улучшенный беспроводной терминал изготовления",
+  "wireless_advanced.mode": "Текущий режим: %s",
+  "wireless_advanced.mode.add": "§bДобавление",
+  "wireless_advanced.mode.swapped": "Выбран режим: %s",
+  "wireless_advanced.mode.use": "§dИспользование",
+  "wireless_advanced.port_list": "Сохранённые соединения (%s/%s):"
 }
