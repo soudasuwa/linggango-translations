@@ -21,9 +21,10 @@ mkdir -p work/results
 
 Omit `--namespace` to scan all namespaces. Omit `--names-only` to include
 other standard language keys. Repeat `--assets` for directories that contain
-an `assets/` folder, in load order. Inspect `_report.json` for malformed
-language files and conflicting values. English conflicts are skipped for
-manual review. Key presence measures coverage. Review in-game text to check
+an `assets/` folder, in load order. These layers take precedence over mod JARs.
+The later layer wins when several layers define the same key. Inspect
+`_report.json` for overrides, source repairs, read errors, and unresolved
+conflicts. The scanner skips unresolved English conflicts for manual review. Key presence measures coverage. Review in-game text to check
 translation quality and how the client loads assets.
 
 The scanner groups jobs by namespace and sorts keys so related entries tend

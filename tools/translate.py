@@ -60,13 +60,24 @@ def create_jobs(args):
     dictionaries = defaultdict(dict)
     issues = []
     collisions = set()
+    overrides = set()
+    repairs = []
 
-    def accept(path, load, label):
+    def accept(path, load, label, *, is_overlay=False):
         namespace, locale = LANG_PATH.fullmatch(path).groups()
         if locale not in locales or (args.namespace and namespace not in args.namespace):
             return
         try:
-            entries = json.loads(load().decode("utf-8-sig"))
+            raw = load().decode("utf-8-sig")
+            try:
+                entries = json.loads(raw)
+            except json.JSONDecodeError:
+                bad_suffix = 'RAM!""",'
+                if path != "assets/cheaprd/lang/en_us.json" or raw.count(bad_suffix) != 1:
+                    raise
+                # CheapRD 1.38 has two stray quotes at the end of one tooltip.
+                entries = json.loads(raw.replace(bad_suffix, 'RAM!",', 1))
+                repairs.append(f"{label}: removed two stray quotes from the render distance tooltip")
             if not isinstance(entries, dict) or any(not isinstance(v, str) for v in entries.values()):
                 raise ValueError("expected a JSON object with string values")
         except (ValueError, OSError, BadZipFile, RuntimeError) as error:
@@ -76,9 +87,14 @@ def create_jobs(args):
         for key, value in entries.items():
             if key in {"_", "_comment", "comment_id"}:
                 continue
-            if key in target and target[key] != value:
-                collisions.add((namespace, locale, key))
-        target.update(entries)
+            identity = (namespace, locale, key)
+            if is_overlay:
+                if identity in collisions or (key in target and target[key] != value):
+                    overrides.add(identity)
+                collisions.discard(identity)
+            elif key in target and target[key] != value:
+                collisions.add(identity)
+            target[key] = value
 
     if not args.mods.is_dir():
         raise ValueError(f"mods directory does not exist: {args.mods}")
@@ -99,7 +115,7 @@ def create_jobs(args):
         for path in sorted(layer.glob("assets/*/lang/*.json")):
             relative = path.relative_to(layer).as_posix()
             if LANG_PATH.fullmatch(relative):
-                accept(relative, path.read_bytes, str(path))
+                accept(relative, path.read_bytes, str(path), is_overlay=True)
 
     if args.jobs.exists() and any(args.jobs.iterdir()):
         raise ValueError("job directory already contains files; use a fresh directory")
@@ -144,6 +160,7 @@ def create_jobs(args):
     write_json(args.jobs / "_report.json", {
         "jars": len(jars), "jobs": job_count, "keys": key_count,
         "read_errors": issues, "conflicting_values": sorted(collisions),
+        "asset_overrides": sorted(overrides), "source_repairs": repairs,
     })
     print(f"{key_count:,} missing keys in {job_count:,} jobs. "
           f"{len(issues)} read errors and {len(collisions)} conflicts. See _report.json.")
