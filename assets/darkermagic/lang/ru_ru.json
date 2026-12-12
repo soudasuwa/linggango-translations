@@ -1,4 +1,11 @@
 {
+  "advancements.darkermagic.full_set_warden_mage.description": "Улучшите броню до полного комплекта брони боевого мага Хранителя.",
+  "advancements.darkermagic.full_set_warden_mage.title": "Единство с Хранителем",
+  "advancements.darkermagic.spell_book_volume_of_the_deep.description": "Улучшите книгу до «Тома глубин».",
+  "advancements.darkermagic.spell_book_volume_of_the_deep.title": "Мастер потустороннего",
+  "advancements.darkermagic.whisper_staff_obtain.description": "Создайте Посох шёпота.",
+  "advancements.darkermagic.whisper_staff_obtain.title": "Глубины шепчут в ответ",
+  "creativetab.deeper_darker_spellbooks": "Deeper and Darker: книги заклинаний",
   "entity.darkermagic.summoned_sculk_centipede": "Призванная сколковая сороконожка",
   "entity.darkermagic.summoned_sculk_snapper": "Призванный сколковый щёлкун",
   "entity.darkermagic.summoned_shattered": "Призванный Расколотый",
@@ -16,5 +23,13 @@
   "item.darkermagic.warden_mage_chestplate": "Нагрудник боевого мага Хранителя",
   "item.darkermagic.warden_mage_helmet": "Шлем боевого мага Хранителя",
   "item.darkermagic.warden_mage_leggings": "Поножи боевого мага Хранителя",
-  "item.darkermagic.whisper_staff": "Шёпот"
+  "item.darkermagic.whisper_staff": "Шёпот",
+  "spell.darkermagic.summoned_sculk_centipede": "Призыв скалковой многоножки",
+  "spell.darkermagic.summoned_sculk_centipede.guide": "Призывает скалковую многоножку из Иномирья",
+  "spell.darkermagic.summoned_sculk_snapper": "Призыв скалкового щелкуна",
+  "spell.darkermagic.summoned_sculk_snapper.guide": "Призывает скалкового щелкуна из Иномирья",
+  "spell.darkermagic.summoned_shattered": "Призыв Расколотого",
+  "spell.darkermagic.summoned_shattered.guide": "Призывает Расколотого из Иномирья",
+  "spell.darkermagic.summoned_warden": "Призыв Хранителя",
+  "spell.darkermagic.summoned_warden.guide": "Призывает Хранителя из самых глубоких недр"
 }

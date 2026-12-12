@@ -1,0 +1,13 @@
+{
+  "biggerstacks.config.title": "Настроить размер стопки",
+  "biggerstacks.enchbox.alt": "Размер стопки зачарованных книг",
+  "biggerstacks.enchbox.label": "Зачарованные книги",
+  "biggerstacks.exact.count": "Точное количество: %s",
+  "biggerstacks.normalbox.alt": "Размер стопки обычных предметов",
+  "biggerstacks.normalbox.label": "Обычные предметы",
+  "biggerstacks.overwrite.warn": "Это перезапишет ваш файл пользовательских правил!",
+  "biggerstacks.player.expected": "Команду может выполнить только игрок",
+  "biggerstacks.potsbox.alt": "Размер стопки зелий",
+  "biggerstacks.potsbox.label": "Зелья",
+  "biggerstacks.save": "Сохранить"
+}

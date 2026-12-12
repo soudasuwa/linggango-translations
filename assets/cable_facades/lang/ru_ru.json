@@ -1,3 +1,7 @@
 {
+  "cable_facades.directional_facade.empty": "Направленный фасад - пустой",
+  "cable_facades.directional_facade.name_prefix": "Направленный фасад - ",
+  "cable_facades.jei.any_block": "Любой блок",
+  "cable_facades.jei.facade_any_block": "Фасад - любой блок",
   "item.cable_facades.directional_facade": "Направленный фасад"
 }

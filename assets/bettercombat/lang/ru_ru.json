@@ -1,0 +1,6 @@
+{
+  "text.autoconfig.bettercombat.option.client.firstPersonAnimations": "Анимации атак игрока от первого лица",
+  "text.autoconfig.bettercombat.option.client.firstPersonAnimations.@Tooltip": "Анимации атак игрока. Меняйте настройку, только если используете моды камеры.",
+  "text.autoconfig.bettercombat.option.client.mineWithWeaponBlacklist": "Список запрета оружия для добычи",
+  "text.autoconfig.bettercombat.option.client.mineWithWeaponBlacklist.@Tooltip": "Оружие с ID, подходящим под это регулярное выражение, не будет использоваться для добычи блоков"
+}

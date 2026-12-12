@@ -1,0 +1,8 @@
+{
+  "cameraoverhaul_revamp.config.cameraSmoothing.desc": "Настраивает общее сглаживание наклона и поворота камеры. Не влияет на прицеливание.",
+  "cameraoverhaul_revamp.config.cameraSmoothing.name": "Сглаживание камеры",
+  "cameraoverhaul_revamp.config.contextTransitionSmoothing.desc": "Задаёт плавность переходов между профилями ходьбы, плавания и других действий.",
+  "cameraoverhaul_revamp.config.contextTransitionSmoothing.name": "Сглаживание переходов между профилями",
+  "cameraoverhaul_revamp.config.maxEffectiveSpeed.desc": "Ограничивает влияние скорости на наклон и крен камеры, чтобы она не дёргалась при полёте на элитрах, отбрасывании и других резких движениях.",
+  "cameraoverhaul_revamp.config.maxEffectiveSpeed.name": "Максимальная учитываемая скорость"
+}

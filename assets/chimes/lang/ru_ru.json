@@ -37,5 +37,15 @@
   "block.glass_wind_bell.white.tag": "Белый парус",
   "block.glass_wind_bell.yellow.base": "Жёлтое основание",
   "block.glass_wind_bell.yellow.tag": "Жёлтый парус",
+  "chimes.configGui.animations.button": "Музыка ветра",
+  "chimes.configGui.bamboo_leaf.button": "Падающие листья бамбука",
+  "chimes.configGui.options.animated": "С анимацией",
+  "chimes.configGui.options.off": "Выкл.",
+  "chimes.configGui.options.on": "Вкл.",
+  "chimes.configGui.options.static": "Без анимации",
+  "chimes.configGui.title": "Настройки Chimes",
+  "chimes.subtitles.wind_chime.chimes": "Музыка ветра звенит",
+  "chimes.subtitles.wind_chime.shimmers": "Музыка ветра переливается",
+  "chimes.subtitles.wind_chime.tie": "Музыка ветра привязана",
   "item.glass_wind_bell.customizable": "Настраиваемая"
 }

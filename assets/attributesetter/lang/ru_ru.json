@@ -1,4 +1,5 @@
 {
   "block.attributesetter.example_block": "Примерный блок",
-  "item.attributesetter.example_item": "Примерный предмет"
+  "item.attributesetter.example_item": "Примерный предмет",
+  "itemGroup.attributesetter": "Вкладка примера мода"
 }

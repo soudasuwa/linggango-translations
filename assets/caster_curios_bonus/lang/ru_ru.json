@@ -23,5 +23,14 @@
   "item.caster_curios_bonus.voidsnare": "Ловушка пустоты",
   "item.caster_curios_bonus.voidsnare.desc": "Убейте заклинанием далёкую цель, чтобы её добыча мгновенно переместилась к вам.",
   "item.caster_curios_bonus.zephyr_boon": "Дар зефира",
-  "item.caster_curios_bonus.zephyr_boon.desc": "Заклинания дают ускорение полёта, похожее на эффект ракеты-фейерверка."
+  "item.caster_curios_bonus.zephyr_boon.desc": "Заклинания дают ускорение полёта, похожее на эффект ракеты-фейерверка.",
+  "item_group.caster_curios_bonus": "Бонусы аксессуаров заклинателя",
+  "message.caster_curios_bonus.reckless_utterance.become_silent": "Вы перегружены и не можете произносить заклинания!",
+  "message.caster_curios_bonus.reckless_utterance.silent_cast_blocked": "Вы перегружены и не можете произносить заклинания! (осталось %s с)",
+  "spell.caster_curios_bonus.arcane_overdrive": "Магический форсаж",
+  "spell.caster_curios_bonus.arcane_overdrive.guide": "На короткое время заклинания не тратят ману и не требуют перезарядки, но накапливают перегрузку. При полной перегрузке вы теряете возможность произносить заклинания.",
+  "tooltip.item.caster_curios_bonus.eureka.cd_bonus": "Бонус к сокращению перезарядки: +%s%%",
+  "tooltip.item.caster_curios_bonus.mind_to_matter.health_bonus": "Бонус к максимальному здоровью: %s",
+  "tooltip.item.caster_curios_bonus.reckless_utterance.overload": "Перегрузка: %s",
+  "tooltip.item.caster_curios_bonus.reckless_utterance.silent": "Время без заклинаний: %s с"
 }

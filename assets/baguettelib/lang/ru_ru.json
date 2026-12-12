@@ -1,4 +1,5 @@
 {
   "block.baguettelib.example_block": "Примерный блок",
-  "item.baguettelib.example_item": "Примерный предмет"
+  "item.baguettelib.example_item": "Примерный предмет",
+  "itemGroup.baguettelib": "Вкладка примера мода"
 }

@@ -1,7 +1,19 @@
 {
+  "attribute.celestial_core.armor_penetration": "Пробивание брони",
+  "attribute.celestial_core.toughness_penetration": "Пробивание твёрдости брони",
   "block.celestial_core.reinforced_ocean_block": "Укреплённый океанский блок",
   "block.celestial_core.sakura_steel_block": "Блок сакуровой стали",
   "block.celestial_core.virtual_gold_block": "Блок виртуального золота",
+  "celestial_core.tooltip.anvil_forge_info": "Куйте вместе с предметом на наковальне",
+  "celestial_core.tooltip.broken_totem": "Шанс выпадения при срабатывании тотема: %s",
+  "celestial_core.tooltip.full_set": "Эффект полного комплекта: %s",
+  "celestial_core.tooltip.loot_box_info": "В этой коробке могут быть предметы из %s",
+  "celestial_core.tooltip.ocean_tool": "Убирает штраф к скорости добычи под водой",
+  "celestial_core.tooltip.sakura_fragment": "Шанс выпадения при разрушении вишнёвой листвы: %s",
+  "celestial_core.tooltip.sakura_series": "Восстанавливает 1 ед. прочности каждые %s с",
+  "celestial_core.tooltip.virtual_gold_general": "Хорошо поддаётся зачарованию",
+  "celestial_core.tooltip.virtual_gold_nugget": "Шанс выпадения из горящих мобов в зачарованной золотой броне: %s",
+  "celestial_core.tooltip.virtual_gold_tool": "Каждые чары увеличивают урон от атаки и скорость добычи на %s",
   "effect.celestial_core.fear_curse": "Проклятие страха",
   "effect.celestial_core.fear_curse.description": "Вы получите урон при атаке",
   "effect.celestial_core.silent": "Безмолвие",
@@ -57,5 +69,7 @@
   "item.minecraft.splash_potion.effect.arrow_damage": "Взрывное зелье урона от стрел",
   "item.minecraft.splash_potion.effect.long_arrow_damage": "Взрывное зелье урона от стрел",
   "item.minecraft.tipped_arrow.effect.arrow_damage": "Стрела урона от стрел",
-  "item.minecraft.tipped_arrow.effect.long_arrow_damage": "Стрела урона от стрел"
+  "item.minecraft.tipped_arrow.effect.long_arrow_damage": "Стрела урона от стрел",
+  "itemGroup.celestial_core.tools": "Инструменты Celestial Core",
+  "jei.fluid_transformation.title": "Преобразование жидкостей"
 }

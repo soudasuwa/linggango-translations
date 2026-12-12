@@ -1,4 +1,7 @@
 {
+  "arseng.page.source_acceptor": "Преобразователь источника ME превращает источник в энергию AE. Подключите его к сети ME и подавайте в него источник через реле, чтобы питать сеть от источника.",
+  "arseng.page.source_acceptor_description": "Преобразователь источника доступен в виде блока и кабельного элемента.",
+  "arseng.page.source_cell_housing": "Ячейки источника ME создаются с корпусом ячейки источника ME. Они хранят источник из множества банок в системе Applied Energistics 2.",
   "block.arseng.me_source_jar": "Банка источника ME",
   "block.arseng.source_acceptor": "Преобразователь источника ME",
   "item.arseng.cable_source_acceptor": "Приёмник источника ME",
@@ -15,5 +18,6 @@
   "item.arseng.source_storage_cell_256k": "Ячейка хранения источника ME на 256 тыс.",
   "item.arseng.source_storage_cell_4k": "Ячейка хранения источника ME на 4 тыс.",
   "item.arseng.source_storage_cell_64k": "Ячейка хранения источника ME на 64 тыс.",
-  "item.arseng.spell_p2p_tunnel": "Туннель P2P заклинаний ME"
+  "item.arseng.spell_p2p_tunnel": "Туннель P2P заклинаний ME",
+  "itemGroup.arseng": "Ars Énergistique"
 }
