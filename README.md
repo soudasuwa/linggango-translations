@@ -4,7 +4,7 @@ Unofficial Russian resource pack for [Linggango 6.6.9](https://www.curseforge.co
 
 ## Install
 
-1. Download [linggango-ru-v0.2.2.zip](https://github.com/soudasuwa/linggango-translations/releases/download/v0.2.2/linggango-ru-v0.2.2.zip).
+1. Download [linggango-ru-v0.2.3.zip](https://github.com/soudasuwa/linggango-translations/releases/download/v0.2.3/linggango-ru-v0.2.3.zip).
 2. Place the ZIP in your Linggango instance's `resourcepacks` folder and disable older Linggango translation ZIPs.
 3. In Minecraft, open **Options → Resource Packs**, enable the pack, then select **Русский (Россия)** under **Language**.
 

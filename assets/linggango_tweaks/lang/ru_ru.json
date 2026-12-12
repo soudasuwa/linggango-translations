@@ -258,6 +258,7 @@
   "enchantment.linggango_tweaks.vest_shredder": "Разрушитель жилета",
   "enchantment.linggango_tweaks.vest_shredder.desc": "Частично обходит поглощение урона бронёй цели. Почти бесполезен против мобов без брони, зато особенно силён против хорошо бронированных боссов.",
   "entity.linggango_tweaks.falling_snow": "Падающий снег",
+  "entity.linggango_tweaks.slam_block": "Блок удара о землю",
   "entity.linggango_tweaks.sparring_dummy": "Манекен для спарринга",
   "gui.linggango_tweaks.fluid_port.click_hint": "Нажмите, держа ведро или бак",
   "gui.linggango_tweaks.fluid_port.empty": "Пусто",
