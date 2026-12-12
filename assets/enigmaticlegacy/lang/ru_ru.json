@@ -5,6 +5,7 @@
   "advancement.enigmaticlegacy:fabulousScroll.desc": "Получите Милость Создателя",
   "block.enigmaticlegacy.astral_block": "Мешок астральной пыли",
   "block.enigmaticlegacy.star_fabric": "Звёздная ткань",
+  "book.enigmaticlegacy.entry.avarice_scroll.page.5": "Главное, не дай жадности завладеть разумом, и всё будет хорошо.",
   "book.enigmaticlegacy.entry.cosmic_scroll.name": "Благосклонность Архитектора",
   "book.enigmaticlegacy.entry.cosmic_scroll.page.1": "Большинство полубогов, даже почти достигших божественности, не могут овладеть силой этого овеянного слухами свитка. Право владеть им дарует сам Архитектор. По слухам, путь в $(l:https://discord.gg/fuWK8ns)его владения$(/l) долог и полон опасностей, и лишь немногие из их обитателей удостоились внимания божества.",
   "book.enigmaticlegacy.entry.cosmic_scroll.page.2": "Зато избранным даруется непревзойдённая сила, чтобы мир мог греться в лучах их славы, а они могли нести свою веру другим.",
@@ -14,6 +15,7 @@
   "book.enigmaticlegacy.entry.eldritch_pan.page.3": "или настолько глубоко укоренился в душе, что продолжит преследовать вас и без него.<br2/>Пасть прожорливой сковороды всегда открыта и, как вам кажется, ведёт в желудок существа непостижимых размеров. Оно даровало вам сердце бездны или просто страдает от того же неутолимого аппетита? Возможно, лучше не знать.",
   "book.enigmaticlegacy.entry.eldritch_pan.page.4": "Обещание запретного плода раз и навсегда утолить голод соблазнительнее, чем когда-либо. Но вы осторожны. Для проклятых всё редко бывает так просто. Лишите себя голода, и на его место наверняка придёт новая напасть.<br2/>Мало кто теперь осмелится встать на вашем пути. Те, кто видел, как вы рвёте и пожираете плоть, давите и бросаете сердца и высасываете кровь до капли",
   "book.enigmaticlegacy.entry.eldritch_pan.page.5": "на своём бесконечном пиру, потрясены. А поверженные вами не вернулись, чтобы поведать об этом.<br2/>Что или кто станет вашим следующим блюдом?",
+  "book.enigmaticlegacy.entry.etherium_scythe.page.4": "эфириумовые инструменты, она тоже очень прочная.",
   "book.enigmaticlegacy.entry.sharpshooter_enchantment.heading.1": "Чары",
   "book.enigmaticlegacy.entry.sharpshooter_enchantment.name": "Меткий стрелок",
   "book.enigmaticlegacy.entry.sharpshooter_enchantment.page.1": "Одни из самых полезных чар для арбалета.<br2/>Они увеличивают урон от стрел арбалета, подобно «Силе» на луке. Каждый уровень «Меткого стрелка» увеличивает базовый урон арбалета на <&l>+40%%$(clear).",
@@ -34,6 +36,7 @@
   "message.enigmaticlegacy.eldritch_pan_buff": "Вкус новой души делает прожорливую сковороду ещё сильнее.",
   "message.enigmaticlegacy.permadeath": "Сама попытка совершить этот подвиг доказывает вашу храбрость.\nПусть ваша разбитая душа наконец обретёт покой.",
   "message.enigmaticlegacy.voiceover_experimental": "§eПривет! На связи разработчик §6Enigmatic Legacy§e. Озвучку редко добавляют в моды, поэтому пока это эксперимент. Мне важно узнать мнение игроков. Поиграйте немного с озвучкой и поделитесь впечатлениями в моём §6Discord§e: §6https://discord.gg/fuWK8ns",
+  "tooltip.enigmaticlegacy.avariceScroll5": "§5Даёт §6%1$s§6 шанс§5 выпадения §61 изумруда§5",
   "tooltip.enigmaticlegacy.blessed1": "§5Его сила возрастает в присутствии того,",
   "tooltip.enigmaticlegacy.blessed2": "§5кого избрал сам Архитектор.",
   "tooltip.enigmaticlegacy.blessedOnesOnly1": "Только избранные Архитектором",
@@ -83,6 +86,8 @@
   "tooltip.enigmaticlegacy.eldritchPanKills1": "§dУбито разных существ: %s",
   "tooltip.enigmaticlegacy.eldritchPanKillsMax": "§6Сковорода сыта… а вы ещё нет.",
   "tooltip.enigmaticlegacy.eldritchPanLore1": "§5Воплощение дикого первобытного голода.",
+  "tooltip.enigmaticlegacy.enigmaticAmuletShift5": "§5Подойдите к сосуду, чтобы вернуть утраченное.",
+  "tooltip.enigmaticlegacy.etheriumArmorSetBonus6": "§5  ",
   "tooltip.enigmaticlegacy.theJudgement1": "§5При атаке наносит урон каждому",
   "tooltip.enigmaticlegacy.theJudgement2": "§5существу в радиусе §6%s§6 блоков§5",
   "tooltip.enigmaticlegacy.theJudgement3": "§5от цели.",
@@ -90,5 +95,8 @@
   "tooltip.enigmaticlegacy.theJudgement5": "§5все выпавшие предметы в радиусе атаки.",
   "tooltip.enigmaticlegacy.theJudgement6": "§dРежим: %s",
   "tooltip.enigmaticlegacy.theJudgementMode0": "§6Обычный",
-  "tooltip.enigmaticlegacy.theJudgementMode1": "§6Удалять добычу"
+  "tooltip.enigmaticlegacy.theJudgementMode1": "§6Удалять добычу",
+  "tooltip.enigmaticlegacy.twistedPotion3": "§5на грани смерти.",
+  "tooltip.enigmaticlegacy.unwitnessedAmuletShift4": "§5судьба владельца предрешена.",
+  "tooltip.enigmaticlegacy.voidPearl14": "§5это вас не убьёт."
 }
