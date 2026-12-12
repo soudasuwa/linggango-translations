@@ -93,7 +93,7 @@
   "enchantment.dungeonnowloading.break_protection": "Защита от поломки",
   "enchantment.dungeonnowloading.break_protection.desc": "При поломке предмет превращается в обломки, которые можно починить.",
   "enchantment.dungeonnowloading.durable": "Прочность",
-  "enchantment.dungeonnowloading.durable.desc": "Снижает потерю прочности: 4 + 2×уровень попаданий на единицу прочности.",
+  "enchantment.dungeonnowloading.durable.desc": "Прочность снижается реже: на 1 ед. за каждые (4 + 2 × уровень чар) попаданий.",
   "enchantment.dungeonnowloading.gigantism": "Гигантизм",
   "enchantment.dungeonnowloading.gigantism.desc": "Увеличивает размер призванного моба.",
   "enchantment.dungeonnowloading.nullification": "Обнуление",

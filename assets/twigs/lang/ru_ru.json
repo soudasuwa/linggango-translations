@@ -256,7 +256,16 @@
   "block.twigs.yellow_silt_shingle_stairs": "Лестница из жёлтой черепицы с пылью",
   "block.twigs.yellow_silt_shingle_wall": "Стена из жёлтой черепицы с пылью",
   "block.twigs.yellow_silt_shingles": "Жёлтая черепица из пыли",
+  "container.twigs.silt_pot": "Горшок из ила",
   "item.twigs.silt_ball": "Шар пыли",
   "item.twigs.silt_brick": "Кирпич из пыли",
-  "item.twigs.twigs": "Ветви"
+  "item.twigs.twigs": "Ветви",
+  "mod.twigs.contact.discord": "Discord",
+  "mod.twigs.name": "Twigs",
+  "stat.minecraft.open_silt_pot": "Горшки из ила открываются",
+  "subtitles.block.lamp.off": "Лампа выключается",
+  "subtitles.block.lamp.on": "Лампа включается",
+  "subtitles.entity.twigs.pebble.throw": "Камешек летит",
+  "subtitles.item.bronzed_seashell.play": "Бронзовая раковина звучит",
+  "twigs.item_group": "Twigs"
 }

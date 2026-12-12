@@ -1,0 +1,15 @@
+{
+  "tinymultiblocklib.configuration.disable_multiblock_previews": "Отключить предпросмотр многоблочных структур",
+  "tinymultiblocklib.configuration.disable_multiblock_previews.tooltip": "Скрывает полупрозрачную подсказку при установке многоблочной структуры",
+  "tinymultiblocklib.configuration.preview_blacklist": "Исключения из предпросмотра",
+  "tinymultiblocklib.configuration.preview_blacklist.button": "Изменить",
+  "tinymultiblocklib.configuration.preview_blacklist.tooltip": "Список блоков, для которых скрыт предпросмотр",
+  "tinymultiblocklib.configuration.preview_whitelist": "Разрешённый предпросмотр",
+  "tinymultiblocklib.configuration.preview_whitelist.button": "Изменить",
+  "tinymultiblocklib.configuration.preview_whitelist.tooltip": "Список блоков, для которых виден предпросмотр",
+  "tinymultiblocklib.configuration.previews_for_everything": "Предпросмотр для всех блоков",
+  "tinymultiblocklib.configuration.previews_for_everything.tooltip": "Включает предпросмотр для всех блоков. Используется для отладки",
+  "tinymultiblocklib.configuration.section.tinymultiblocklib.client.toml": "Настройки клиента TMBL",
+  "tinymultiblocklib.configuration.section.tinymultiblocklib.client.toml.title": "Настройки клиента TMBL",
+  "tinymultiblocklib.configuration.title": "Tiny Multiblock Lib"
+}

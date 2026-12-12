@@ -98,5 +98,10 @@
   "pehkui.configgui.scaledDefense": "Учитывать масштаб защиты",
   "pehkui.configgui.scaledExplosions": "Учитывать масштаб взрывов",
   "pehkui.configgui.scaledFallDamage": "Изменять урон от падения в зависимости от масштаба движения",
-  "pehkui.configgui.scaledHealth": "Учитывать масштаб здоровья"
+  "pehkui.configgui.scaledHealth": "Учитывать масштаб здоровья",
+  "pehkui.configgui.scaledItemDrops": "Включать масштаб выпадения предметов",
+  "pehkui.configgui.scaledMotion": "Включать масштаб движения",
+  "pehkui.configgui.scaledProjectiles": "Включать масштаб выпущенных снарядов",
+  "pehkui.configgui.scaledReach": "Включать масштабы дальности взаимодействия и атаки",
+  "pehkui.configgui.scalesKeptOnRespawn": "Список ID типов масштаба, которые сохраняются после возрождения"
 }

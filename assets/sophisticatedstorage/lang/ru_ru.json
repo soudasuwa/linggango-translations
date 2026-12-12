@@ -5,6 +5,17 @@
   "block.sophisticatedstorage.iron_tank": "Железный бак",
   "block.sophisticatedstorage.netherite_tank": "Незеритовый бак",
   "block.sophisticatedstorage.tank": "Бак",
+  "gui.sophisticatedstorage.linked_storage.primary": "Главное связанное хранилище",
+  "gui.sophisticatedstorage.linked_storage.secondary": "Связанное хранилище",
+  "gui.sophisticatedstorage.material": "Материал",
+  "gui.sophisticatedstorage.status.ender_linker.packed_storage": "Упакованное хранилище нельзя связать",
+  "gui.sophisticatedstorage.status.packing_tape_linked_storage": "Связанное хранилище нельзя упаковать",
+  "gui.sophisticatedstorage.status.tier_upgrade_main_linked_storage_only": "Повысить уровень можно только у главного связанного хранилища",
+  "gui.sophisticatedstorage.tank.amount": "%s / %s mB",
+  "gui.sophisticatedstorage.tank.empty": "Пусто",
+  "gui.sophisticatedstorage.tank.xp_amount": "%s / %s ур. опыта",
+  "gui.sophisticatedstorage.upgrades.buttons.do_not_refill_input": "Не пополнять входную ячейку",
+  "gui.sophisticatedstorage.upgrades.buttons.refill_input": "Пополнять входную ячейку",
   "item.sophisticatedstorage.stack_upgrade_tier_1_plus_to_tier_2_conversion": "Преобразование улучшения стопок: уровень 1+ в уровень 2",
   "item.sophisticatedstorage.stack_upgrade_tier_1_plus_to_tier_3_conversion": "Преобразование улучшения стопок: уровень 1+ в уровень 3",
   "item.sophisticatedstorage.stack_upgrade_tier_1_plus_to_tier_4_conversion": "Преобразование улучшения стопок: уровень 1+ в уровень 4",
@@ -24,5 +35,8 @@
   "item.sophisticatedstorage.tank.mode.collect_fluid": "Забрать жидкость",
   "item.sophisticatedstorage.tank.mode.dispense_fluid": "Выпустить жидкость",
   "item.sophisticatedstorage.tank.mode.place_tank": "Разместить бак",
-  "item.sophisticatedstorage.tank.tooltip.capacity": "Вместимость: %s мБ"
+  "item.sophisticatedstorage.tank.tooltip.capacity": "Вместимость: %s мБ",
+  "sophisticatedstorage.configuration.genericWoodStorageModIds": "ID модов для хранилищ из обычной древесины",
+  "sophisticatedstorage.configuration.genericWoodStorageModIdsIsAllowList": "Использовать ID модов для хранилищ из обычной древесины как список разрешённых",
+  "sophisticatedstorage.configuration.showHigherTierGenericWoodVariants": "Показывать улучшенные варианты из обычной древесины"
 }

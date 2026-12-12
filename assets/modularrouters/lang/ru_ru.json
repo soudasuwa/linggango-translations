@@ -1,6 +1,27 @@
 {
+  "config.jade.plugin_modularrouters.router": "Модульный маршрутизатор",
   "item.modularrouters.energy_distributor_module": "Модуль распределения энергии",
   "item.modularrouters.energy_output_module": "Модуль вывода энергии",
   "item.modularrouters.energy_upgrade": "Улучшение энергии",
-  "item.modularrouters.tag_filter": "Фильтр тегов"
+  "item.modularrouters.tag_filter": "Фильтр тегов",
+  "itemGroup.modularrouters": "Modular Routers",
+  "modularrouters.chatText.targetValidation.BAD_DIMENSION": "§c✘ Измерение запрещено",
+  "modularrouters.guiText.label.breakMatchType.BLOCK": "По блоку",
+  "modularrouters.guiText.label.breakMatchType.ITEM": "По выпадающим предметам",
+  "modularrouters.guiText.label.noTags": "Нет тегов предметов",
+  "modularrouters.guiText.label.selectTag": "Выберите тег предметов",
+  "modularrouters.guiText.popup.breaker.matchType": "§a§nТип совпадения ${br} ${br}§r- По выпадающим предметам: фильтр проверяет, что выпадет при разрушении блока. Шёлковое касание меняет добычу.${br}- По блоку: фильтр проверяет сам блок. Например, камень в фильтре подойдёт для каменных блоков и без Шёлкового касания, хотя выпадет булыжник.",
+  "modularrouters.guiText.tooltip.energy.from_router": "Передавать энергию из буфера маршрутизатора в предмет",
+  "modularrouters.guiText.tooltip.energy.none": "Без передачи энергии",
+  "modularrouters.guiText.tooltip.energy.rate": "Макс. скорость передачи: %s FE/t",
+  "modularrouters.guiText.tooltip.energy.to_router": "Передавать энергию из предмета в буфер маршрутизатора",
+  "modularrouters.itemText.activator.action.ATTACK_ENTITY": "Атаковать ближайшую сущность",
+  "modularrouters.itemText.misc.energyUsage": "§eРасход энергии: §b%d FE за операцию",
+  "modularrouters.itemText.misc.energyWarning": "§6Одному или нескольким установленным модулям нужна энергия FE.${br}Маршрутизатору нужно больше энергии FE!",
+  "modularrouters.itemText.misc.energyWarning.noBuffer": "§6Одному или нескольким установленным модулям нужна энергия FE.${br}Добавьте одно или несколько энергетических улучшений!",
+  "modularrouters.itemText.misc.upgrades": "Улучшения",
+  "modularrouters.itemText.usage.item.energyUpgradeRouter": "• Ёмкость маршрутизатора: %d FE${br}• Скорость передачи маршрутизатора: %d FE за такт маршрутизатора",
+  "modularrouters.itemText.usage.item.energy_distributor_module": "Без проводов передаёт энергию FE в ближайшие блоки, которые её принимают. Источник — буфер энергии маршрутизатора или любой предмет с энергией в буфере предметов",
+  "modularrouters.itemText.usage.item.energy_output_module": "Выталкивает энергию FE из буфера энергии маршрутизатора или любого предмета с энергией в буфере предметов",
+  "modularrouters.itemText.usage.item.energy_upgrade": "Повышает ёмкость буфера энергии маршрутизатора на %d FE и скорость передачи на %d FE за такт маршрутизатора"
 }

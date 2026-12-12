@@ -1,4 +1,7 @@
 {
+  "advancement.undergarden.cloggrum_battleaxe.desc": "Добудьте клограммский боевой топор у Забытого, который его носит.",
+  "advancement.undergarden.cloggrum_battleaxe.title": "Из холодных мёртвых рук",
+  "biome.undergarden.frosty_smogstem_forest": "Морозный лес дымостволов",
   "block.undergarden.blue_mogmoss_rug": "Синий коврик из могмосса",
   "block.undergarden.grongle_hanging_sign": "Подвесная табличка из гронгла",
   "block.undergarden.smogstem_hanging_sign": "Подвесная табличка из смогстебля",
@@ -24,5 +27,19 @@
   "item.undergarden.smithing_template.forgotten_upgrade.applies_to": "Инструменты коггрума",
   "item.undergarden.smithing_template.forgotten_upgrade.base_slot_description": "Добавьте оружие или инструмент из коггрума",
   "item.undergarden.smithing_template.forgotten_upgrade.ingredients": "Забытый слиток",
-  "item.undergarden.smog_mog_spawn_egg": "Яйцо призыва Смо́га"
+  "item.undergarden.smog_mog_spawn_egg": "Яйцо призыва Смо́га",
+  "subtitles.entity.dweller.jump": "Обитатель прыгает",
+  "subtitles.entity.dweller.remove_saddle": "Седло снято",
+  "subtitles.entity.forgotten.ambient": "Забытый бормочет",
+  "subtitles.entity.forgotten.death": "Забытый погибает",
+  "subtitles.entity.forgotten.hurt": "Забытый ранен",
+  "subtitles.entity.smog_mog.ambient": "С'Мог пищит",
+  "subtitles.entity.smog_mog.death": "С'Мог погибает",
+  "subtitles.entity.smog_mog.hurt": "С'Мог ранен",
+  "trim_material.undergarden.cloggrum": "Клограмм",
+  "trim_material.undergarden.forgotten": "Забытый материал",
+  "trim_material.undergarden.froststeel": "Морозная сталь",
+  "trim_material.undergarden.regalium": "Регалий",
+  "trim_material.undergarden.utherium": "Утерий",
+  "upgrade.undergarden.forgotten_upgrade": "Улучшение инструментов Забытых"
 }

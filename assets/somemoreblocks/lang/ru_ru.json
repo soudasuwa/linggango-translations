@@ -1,4 +1,12 @@
 {
+  "advancements.somemoreblocks.adventure.grates.description": "Соберите в инвентаре все решётки из Some More Blocks",
+  "advancements.somemoreblocks.adventure.grates.title": "Решительно зря потраченное время...",
+  "advancements.somemoreblocks.husbandry.carved_pale_woods.description": "В каждой фазе Луны вырежьте узор топором на обтёсанном бледном бревне или древесине",
+  "advancements.somemoreblocks.husbandry.carved_pale_woods.title": "А теперь мы украдём... Луну!",
+  "advancements.somemoreblocks.husbandry.redstone_froglights.description": "Соберите в инвентаре все редстоуновые квампы",
+  "advancements.somemoreblocks.husbandry.redstone_froglights.title": "Объединим наши сигналы!",
+  "advancements.somemoreblocks.nether.obtain_cut_netherite.description": "Создайте из незеритовых кирпичей блок, который нельзя разобрать, и сразу пожалейте об этом",
+  "advancements.somemoreblocks.nether.obtain_cut_netherite.title": "Очень серьёзная преданность делу",
   "block.somemoreblocks.black_checkered_tiles": "Чёрная клетчатая плитка",
   "block.somemoreblocks.black_shingles_stairs": "Лестница из чёрной черепицы",
   "block.somemoreblocks.blue_checkered_tiles": "Синяя клетчатая плитка",
@@ -63,5 +71,7 @@
   "block.somemoreblocks.white_checkered_tiles": "Белая клетчатая плитка",
   "block.somemoreblocks.white_shingles_stairs": "Лестница из белой черепицы",
   "block.somemoreblocks.yellow_checkered_tiles": "Жёлтая клетчатая плитка",
-  "block.somemoreblocks.yellow_shingles_stairs": "Лестница из жёлтой черепицы"
+  "block.somemoreblocks.yellow_shingles_stairs": "Лестница из жёлтой черепицы",
+  "gamerule.doSnowAccumulateOnPlants": "Снег на растениях",
+  "gamerule.doSnowAccumulateOnPlants.description": "Если включено, растения с заснеженными вариантами будут покрываться снегом."
 }

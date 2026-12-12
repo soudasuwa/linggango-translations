@@ -1,4 +1,10 @@
 {
+  "death.attack.runiclib.creative_shock": "Из %1$s вышибли всю фантазию",
+  "death.attack.runiclib.creative_shock.player": "%2$s вышиб всю фантазию из %2$s",
+  "death.attack.runiclib.retaliation": "%1$s не выдержал ответного удара",
+  "death.attack.runiclib.retaliation.player": "%1$s не выдержал отдачи после атаки на %2$s",
+  "death.attack.runiclib.venom": "Яд остановил работу жизненно важных органов %1$s",
+  "death.attack.runiclib.venom.player": "%2$s смотрел, как тело %1$s отказало от яда",
   "effect.runiclib.adrenaline": "Адреналин",
   "effect.runiclib.adrenaline.description": "Повышает скорость передвижения тем сильнее, чем меньше здоровья осталось.",
   "effect.runiclib.berserk": "Берсерк",
@@ -46,5 +52,16 @@
   "effect.runiclib.venom": "Яд",
   "effect.runiclib.venom.description": "Со временем наносит пользователю смертельный урон.",
   "effect.runiclib.water_walking": "Хождение по воде",
-  "effect.runiclib.water_walking.description": "Позволяет ходить по воде."
+  "effect.runiclib.water_walking.description": "Позволяет ходить по воде.",
+  "runiclib.generic.burning_retaliation_chance": "Шанс поджечь в ответ",
+  "runiclib.generic.burning_retaliation_length": "Длительность ответного поджога",
+  "runiclib.generic.critical_strike_chance": "Шанс критического удара",
+  "runiclib.generic.critical_strike_multiplier": "Множитель критического удара",
+  "runiclib.generic.dodge_chance": "Шанс уклонения",
+  "runiclib.generic.lifesteal_amount": "Объём вампиризма",
+  "runiclib.generic.lifesteal_chance": "Шанс вампиризма",
+  "runiclib.generic.retaliation_amount": "Урон ответного удара",
+  "runiclib.generic.retaliation_chance": "Шанс ответного удара",
+  "runiclib.generic.vulnerability_chance": "Шанс уязвимости",
+  "runiclib.generic.vulnerability_multiplier": "Множитель уязвимости"
 }

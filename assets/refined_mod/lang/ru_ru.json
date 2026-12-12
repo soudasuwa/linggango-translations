@@ -1,4 +1,5 @@
 {
+  "death.attack.refined_mod.summon_wolves": "%1$s растерзан волками игрока %2$s",
   "effect.refined_mod.hunters_mark_buff": "Фокус охотника",
   "effect.refined_mod.hunters_mark_debuff": "Метка охотника",
   "effect.refined_mod.wolf_timer": "Призванные волки",
@@ -8,5 +9,25 @@
   "item.refined_mod.hunters_bow": "Лук охотника",
   "item.refined_mod.jades_jewel_music_disc": "Музыкальная пластинка",
   "item.refined_mod.jades_jewel_music_disc.desc": "Zero — Драгоценность Джейд",
-  "item.refined_mod.summer_rain_sword": "Летний дождь"
+  "item.refined_mod.summer_rain_sword": "Летний дождь",
+  "spell.refined_mod.create_bonfire": "Создание костра",
+  "spell.refined_mod.create_bonfire.guide": "Призывает магический костёр. Пока он горит, даёт Регенерацию и Поглощение.",
+  "spell.refined_mod.frost_strike": "Морозный удар",
+  "spell.refined_mod.frost_strike.guide": "Наполняет оружие льдом и морозом для размашистого удара. Заклинание нельзя прервать. Урон зависит от урона в ближнем бою оружия в руке. Охлаждённые существа при полном замерзании оказываются скованы льдом.",
+  "spell.refined_mod.glintstar_pebble": "Камешек блестящего камня",
+  "spell.refined_mod.glintstar_pebble.guide": "Направляет силу звёзд и выпускает самонаводящийся снаряд.",
+  "spell.refined_mod.hunters_mark": "Метка охотника",
+  "spell.refined_mod.hunters_mark.guide": "Даёт вам эффект Метки охотника. Немагический урон отмечает цель и наносит дополнительный урон.",
+  "spell.refined_mod.moon_slash": "Лунный разрез",
+  "spell.refined_mod.moon_slash.guide": "Выпускает из оружия широкую волну лунного света. Урон зависит от урона в ближнем бою оружия в руке.",
+  "spell.refined_mod.storm_blade": "Грозовой клинок",
+  "spell.refined_mod.storm_blade.guide": "Выпускает из клинка грозу. Урон зависит от урона в ближнем бою оружия в руке.",
+  "spell.refined_mod.summon_wolves": "Призыв волков",
+  "spell.refined_mod.summon_wolves.guide": "Призывает стаю верных волков, которые следуют за вами и защищают вас.",
+  "spell.refined_mod.thunder_strike": "Удар молнии",
+  "spell.refined_mod.thunder_strike.guide": "Призывает молнию с помощью оружия. Заклинание нельзя прервать. Урон зависит от урона в ближнем бою и чар оружия в руке.",
+  "spell.refined_mod.tidal_wave": "Приливная волна",
+  "spell.refined_mod.tidal_wave.guide": "Обрушивает на область приливную волну, отбрасывая и нанося урон всем на её пути.",
+  "ui.irons_spellbooks.damage": "%d урона",
+  "ui.irons_spellbooks.percent_bonus": "%d%% дополнительного урона"
 }

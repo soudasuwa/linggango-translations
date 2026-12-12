@@ -1,0 +1,14 @@
+{
+  "attribute.puffish_attributes.axe_damage": "Урон топора",
+  "attribute.puffish_attributes.bow_projectile_speed": "Скорость стрелы из лука",
+  "attribute.puffish_attributes.breaking_speed": "Скорость разрушения блоков",
+  "attribute.puffish_attributes.consuming_speed": "Скорость употребления",
+  "attribute.puffish_attributes.crossbow_projectile_speed": "Скорость снаряда из арбалета",
+  "attribute.puffish_attributes.damage_reflection": "Отражение урона",
+  "attribute.puffish_attributes.experience": "Опыт",
+  "attribute.puffish_attributes.mount_speed": "Скорость ездового животного",
+  "attribute.puffish_attributes.sword_damage": "Урон меча",
+  "attribute.puffish_attributes.tamed_damage": "Урон приручённых существ",
+  "attribute.puffish_attributes.tamed_resistance": "Сопротивление урону приручённых существ",
+  "attribute.puffish_attributes.trident_damage": "Урон трезубца"
+}

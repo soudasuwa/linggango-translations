@@ -1,5 +1,16 @@
 {
   "effect.thermal.fortune_revealed": "Открытая удача",
+  "info.thermal.fortune_cookie_bad_luck.0": "Помогите! Меня заперли в пекарне печенья с предсказаниями.",
+  "info.thermal.fortune_cookie_bad_luck.1": "Всё наладится. У кого-нибудь другого.",
+  "info.thermal.fortune_cookie_bad_luck.2": "Я в тебя верю. Больше никто не верит.",
+  "info.thermal.fortune_cookie_bad_luck.3": "Судьба тебя любит. Удача — нет.",
+  "info.thermal.fortune_cookie_bad_luck.4": "Надеюсь, у тебя есть ум или красота. Удачи у тебя ТОЧНО нет.",
+  "info.thermal.fortune_cookie_luck.0": "Удача улыбается тебе.",
+  "info.thermal.fortune_cookie_luck.1": "Твои счастливые числа...",
+  "info.thermal.fortune_cookie_luck.2": "Лучше быть везучим, чем умелым.",
+  "info.thermal.fortune_cookie_luck.3": "Делай или не делай. Не надо пытаться.",
+  "info.thermal.fortune_cookie_luck.4": "Зачем ум и красота, когда тебе везёт?",
   "item.thermal.dynamo_throttle_augment.keyword": "Улучшить динамо",
-  "item.thermal.fortune_cookie": "Печенье с предсказанием"
+  "item.thermal.fortune_cookie": "Печенье с предсказанием",
+  "thermal.book.subtitle": "MC 1.20.1"
 }

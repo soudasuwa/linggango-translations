@@ -1,0 +1,18 @@
+{
+  "subtitles.entity.possessed.hurt": "Одержимый моб ранен",
+  "subtitles.entity.possessed.idle": "Одержимый моб вопит",
+  "subtitles.entity.possessed.unpossess": "Моб освобождён от одержимости",
+  "subtitles.entity.wither.barrage": "Иссушитель обрушивает огненный дождь",
+  "subtitles.entity.wither.charge": "Иссушитель бросается вперёд",
+  "subtitles.entity.wither.death": "Иссушитель погибает",
+  "subtitles.entity.wither.deflect_skull": "Снаряд отражён",
+  "subtitles.entity.wither.hurt": "Иссушитель ранен",
+  "subtitles.entity.wither.idle": "Иссушитель рычит",
+  "subtitles.entity.wither.idle_weak": "Иссушитель визжит",
+  "subtitles.entity.wither.laser": "Иссушитель заряжает луч душ",
+  "subtitles.entity.wither.possess": "Иссушитель вселяется в моба",
+  "subtitles.entity.wither.projectile_explosion": "Далёкий взрыв",
+  "subtitles.entity.wither.shoot": "Иссушитель стреляет",
+  "subtitles.entity.wither.spawn": "Иссушитель вырывается на свободу",
+  "subtitles.entity.wither.stun": "Иссушитель оглушён"
+}

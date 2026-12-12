@@ -1,4 +1,11 @@
 {
+  "gui.sophisticatedcore.buttons.browse_results": "Открыть полный список результатов с поиском",
+  "gui.sophisticatedcore.settings.buttons.z_offset": "Глубина",
+  "gui.sophisticatedcore.settings.buttons.z_offset_detail": "Вывод = ЛКМ\nВвод = ПКМ",
+  "gui.sophisticatedcore.status.ender_linker.already_linked": "Хранилище уже связано",
+  "gui.sophisticatedcore.status.ender_linker.endpoint_has_contents": "Хранилище не пустое",
+  "gui.sophisticatedcore.status.ender_linker.incompatible_endpoint": "Хранилище несовместимо с этой группой связанных хранилищ",
+  "gui.sophisticatedcore.status.ender_linker.unsupported_endpoint": "Хранилище нельзя связать",
   "item.sophisticatedcore.ender_linker": "Связующий эндер-сундука",
   "item.sophisticatedcore.ender_linker.tooltip.blank": "ПКМ по совместимому хранилищу или создайте его вместе с ним",
   "item.sophisticatedcore.ender_linker.tooltip.bound": "ПКМ или создайте вместе с несвязанным совместимым хранилищем, чтобы добавить его",
@@ -10,5 +17,10 @@
   "item.sophisticatedcore.storage.tooltip.fluid_xp_with_capacity": "%s / %s ур. опыта %s",
   "item.sophisticatedcore.storage.tooltip.linked_storage_endpoint": "Конечная точка связанного хранилища: %s",
   "item.sophisticatedcore.storage.tooltip.linked_storage_group": "Группа связанного хранилища: %s",
-  "item.sophisticatedcore.xp_bucket": "Ведро опыта"
+  "item.sophisticatedcore.xp_bucket": "Ведро опыта",
+  "itemGroup.sophisticatedcore": "Sophisticated Core",
+  "tooltip.sophisticatedcore.linked_storage.primary": "Главное связанное",
+  "tooltip.sophisticatedcore.linked_storage.primary_named": "%s (%s)",
+  "tooltip.sophisticatedcore.linked_storage.secondary": "Связанное",
+  "tooltip.sophisticatedcore.linked_storage.secondary_named": "%s (%s)"
 }

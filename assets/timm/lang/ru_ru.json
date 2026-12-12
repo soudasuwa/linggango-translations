@@ -1,0 +1,15 @@
+{
+  "cmd.help": "Список команд TIMM:",
+  "cmd.help.cfg": "Открыть настройки мода",
+  "cmd.help.nowPlaying": "Показать текущую композицию",
+  "cmd.help.skip": "Пропустить текущую композицию или запустить новую",
+  "cmd.help.stop": "Остановить текущую композицию",
+  "cmd.nowPlaying.none": "Сейчас ничего не играет",
+  "cmd.stop": "Воспроизведение остановлено",
+  "cmd.stop.none": "Нет композиции для остановки",
+  "text.autoconfig.timm.option.general.maxDelay": "Максимальный интервал между композициями",
+  "text.autoconfig.timm.option.general.minDelay": "Минимальный интервал между композициями",
+  "text.autoconfig.timm.option.general.printOnSkip": "Показывать сведения о композиции при пропуске",
+  "text.autoconfig.timm.option.general.structureFadeOut": "Плавное затухание музыки структур",
+  "text.autoconfig.timm.title": "Настройки The Immersive Music Mod"
+}

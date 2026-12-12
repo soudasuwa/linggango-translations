@@ -1,0 +1,20 @@
+{
+  "slashh.settings.classic": "Классические росчерки",
+  "slashh.settings.classic.tip": "Показывает старый пиксельный росчерк вместо плавного.",
+  "slashh.settings.colours": "Цвета типов урона",
+  "slashh.settings.colours.tip": "Окрашивает росчерки по типу урона. Огонь оранжевый, мороз светло-голубой и так далее.",
+  "slashh.settings.finishers": "Завершающие удары",
+  "slashh.settings.finishers.tip": "Последний взмах в серии ударов оставляет росчерк в форме X.",
+  "slashh.settings.opacity": "Непрозрачность",
+  "slashh.settings.others": "Другие игроки",
+  "slashh.settings.others.tip": "Показывает росчерки от ударов других игроков.",
+  "slashh.settings.shake": "Тряска камеры",
+  "slashh.settings.show": "Росчерки",
+  "slashh.settings.show.tip": "Включает отображение росчерков.",
+  "slashh.settings.size": "Размер",
+  "slashh.settings.spray": "Брызги крови",
+  "slashh.settings.spray.tip": "Кровавые попадания и всплески кровотечения разбрасывают капли.",
+  "slashh.settings.sweeps": "Дуги размашистых ударов",
+  "slashh.settings.sweeps.tip": "По дополнительным целям размашистого удара проходит широкая плоская дуга.",
+  "slashh.settings.title": "Настройки Slashh"
+}

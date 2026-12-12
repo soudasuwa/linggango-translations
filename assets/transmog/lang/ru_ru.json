@@ -1,4 +1,26 @@
 {
   "block.transmog.transmogrification_table": "Стол трансмогрификации",
-  "item.transmog.void_fragment": "Фрагмент пустоты"
+  "item.transmog.void_fragment": "Фрагмент пустоты",
+  "transmog.config.disable_during_pvp_duration": "Отключать во время PvP",
+  "transmog.config.disable_during_pvp_duration.label": "%d сек.",
+  "transmog.config.disable_during_pvp_duration.tooltip": "Временно скрывает облики, если вы ударили другого игрока или он ударил вас. Значение 0 отключает учёт PvP.",
+  "transmog.config.render": "Отображение обликов",
+  "transmog.config.render.everywhere": "В мире и инвентаре",
+  "transmog.config.render.everywhere.tooltip": "Показывает облики в мире, в инвентарях и на панели быстрого доступа. Подменяет вид предмета даже в инвентаре. Скрытые предметы сохраняют исходный вид в инвентаре. Предметы легко перепутать!",
+  "transmog.config.render.in_world": "В мире",
+  "transmog.config.render.in_world.tooltip": "Показывает облики только в мире, например на персонаже или в руке. Предметы в инвентаре и на панели быстрого доступа сохраняют исходный вид. Используется по умолчанию.",
+  "transmog.config.render.off": "ВЫКЛ",
+  "transmog.config.render.off.tooltip": "Скрывает облики в мире и инвентаре. На клиенте от мода остаются только подсказки в инвентаре.",
+  "transmog.config.tooltip": "Подробность подсказки",
+  "transmog.config.tooltip.full": "Полная",
+  "transmog.config.tooltip.full.tooltip": "Добавляет полную исходную подсказку предмета, чей облик применён. Используется по умолчанию.",
+  "transmog.config.tooltip.minimal": "Краткая",
+  "transmog.config.tooltip.minimal.tooltip": "Добавляет название предмета, чей облик применён.",
+  "transmog.config.tooltip.none": "Нет",
+  "transmog.config.tooltip.none.tooltip": "Убирает из подсказки упоминания об облике предмета.",
+  "transmog.config_title": "Облик",
+  "transmog.creative_tab": "Облик",
+  "transmog.transmog_container": "Применить облик",
+  "transmog.transmog_description": "Применён облик:",
+  "transmog.transmog_hidden": "Скрытый предмет"
 }
