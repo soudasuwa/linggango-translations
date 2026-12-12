@@ -1,0 +1,22 @@
+{
+  "entity.crittersandcompanions.grappling_hook": "Кошка-кошка",
+  "entity.crittersandcompanions.ladybug": "Божья коровка",
+  "entity.crittersandcompanions.roly_poly": "Мокрица",
+  "entity.crittersandcompanions.snail": "Улитка",
+  "entity.crittersandcompanions.stag_beetle": "Жук-олень",
+  "entity.crittersandcompanions.stick_bug": "Палочник",
+  "entity.crittersandcompanions.weevil": "Жёлудевый долгоносик",
+  "item.crittersandcompanions.acorn": "Жёлудь",
+  "item.crittersandcompanions.acorn_hat": "Шляпа-жёлудь",
+  "item.crittersandcompanions.ladybug_spawn_egg": "Яйцо призыва божьей коровки",
+  "item.crittersandcompanions.netherite_dragonfly_armor": "Незеритовая броня стрекозы",
+  "item.crittersandcompanions.roly_poly_spawn_egg": "Яйцо призыва мокрицы",
+  "item.crittersandcompanions.snail_slime_bottle": "Бутылка с улиточной слизью",
+  "item.crittersandcompanions.snail_spawn_egg": "Яйцо призыва улитки",
+  "item.crittersandcompanions.stag_beetle_spawn_egg": "Яйцо призыва жука-оленя",
+  "item.crittersandcompanions.stick_bug_spawn_egg": "Яйцо призыва палочника",
+  "item.crittersandcompanions.weevil_spawn_egg": "Яйцо призыва жёлудевого долгоносика",
+  "item.minecraft.lingering_potion.effect.resistance": "Зелье сопротивления длительного действия",
+  "item.minecraft.potion.effect.resistance": "Зелье сопротивления",
+  "item.minecraft.splash_potion.effect.resistance": "Взрывное зелье сопротивления"
+}

@@ -1,0 +1,6 @@
+{
+  "block.toms_storage.ts.inventory_cable_connector_framed": "Рамочный соединитель кабеля инвентаря",
+  "item.toms_storage.ts.item_filter": "Фильтр предметов",
+  "item.toms_storage.ts.polymorphic_item_filter": "Полиморфный фильтр предметов",
+  "item.toms_storage.ts.tag_item_filter": "Фильтр предметов по тегу"
+}

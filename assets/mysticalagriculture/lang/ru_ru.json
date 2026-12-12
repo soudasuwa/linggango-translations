@@ -1,0 +1,10 @@
+{
+  "block.mysticalagriculture.deepslate_inferium_ore": "Инфериевая руда глубинного сланца",
+  "block.mysticalagriculture.deepslate_prosperity_ore": "Руда процветания глубинного сланца",
+  "block.mysticalagriculture.enchanter": "Зачарователь",
+  "block.mysticalagriculture.seed_reprocessor": "Переработчик семян",
+  "block.mysticalagriculture.soulium_spawner": "Спавнер с soulium",
+  "enchantment.mysticalagriculture.soul_siphoner": "Похититель душ",
+  "enchantment.mysticalagriculture.soul_siphoner.desc": "Увеличивает число душ, получаемых за убийство мобов, на 10% за уровень.",
+  "item.mysticalagriculture.wand": "Жезл"
+}

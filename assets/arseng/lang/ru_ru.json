@@ -1,0 +1,19 @@
+{
+  "block.arseng.me_source_jar": "Банка источника ME",
+  "block.arseng.source_acceptor": "Преобразователь источника ME",
+  "item.arseng.cable_source_acceptor": "Приёмник источника ME",
+  "item.arseng.creative_source_cell": "Творческая ячейка источника ME",
+  "item.arseng.portable_source_cell_16k": "Переносная ячейка источника на 16 тыс.",
+  "item.arseng.portable_source_cell_1k": "Переносная ячейка источника на 1 тыс.",
+  "item.arseng.portable_source_cell_256k": "Переносная ячейка источника на 256 тыс.",
+  "item.arseng.portable_source_cell_4k": "Переносная ячейка источника на 4 тыс.",
+  "item.arseng.portable_source_cell_64k": "Переносная ячейка источника на 64 тыс.",
+  "item.arseng.source_cell_housing": "Корпус ячейки источника ME",
+  "item.arseng.source_p2p_tunnel": "Туннель P2P источника ME",
+  "item.arseng.source_storage_cell_16k": "Ячейка хранения источника ME на 16 тыс.",
+  "item.arseng.source_storage_cell_1k": "Ячейка хранения источника ME на 1 тыс.",
+  "item.arseng.source_storage_cell_256k": "Ячейка хранения источника ME на 256 тыс.",
+  "item.arseng.source_storage_cell_4k": "Ячейка хранения источника ME на 4 тыс.",
+  "item.arseng.source_storage_cell_64k": "Ячейка хранения источника ME на 64 тыс.",
+  "item.arseng.spell_p2p_tunnel": "Туннель P2P заклинаний ME"
+}

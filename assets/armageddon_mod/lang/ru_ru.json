@@ -1,0 +1,9 @@
+{
+  "effect.armageddon_mod.bleeding.description": "§9Кровотечение §8накладывает Кровавое оружие. При 10 уровнях цель получает §9базовый урон удерживаемого оружия §7+ §910% §8текущего здоровья. Эффект сочетается с некоторыми аксессуарами. Его нельзя наложить вместе с §9Стойкостью§8. §9Боссы §7получают меньше урона от §9кровотечения§",
+  "effect.armageddon_mod.solarsear.description": "",
+  "item.armageddon_mod.echo_of_discord.description_1": "",
+  "item.armageddon_mod.echo_of_discord.description_5": "",
+  "item.armageddon_mod.frosted_stick.description_0": "",
+  "item.armageddon_mod.sparkling_stick.description_0": "",
+  "item.armageddon_mod.wooden_boomerang.description_0": ""
+}

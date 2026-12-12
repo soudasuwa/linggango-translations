@@ -12,7 +12,11 @@ from zipfile import ZIP_DEFLATED, BadZipFile, ZipFile, ZipInfo
 
 LANG_PATH = re.compile(r"assets/([a-z0-9_.-]+)/lang/([a-z]{2}_[a-z]{2})\.json")
 LOCALE = re.compile(r"[a-z]{2}_[a-z]{2}")
-TOKENS = re.compile(r"%(?:\d+\$)?[sdif]|%%|§[0-9a-fk-orx]|\n|\t", re.IGNORECASE)
+TOKENS = re.compile(
+    r"%(?:\d+\$)?\d*(?:\.\d+)?[sdif]|%%"
+    r"|§[0-9a-fk-orx]|\{\{[^{}]+\}\}|\n|\t",
+    re.IGNORECASE,
+)
 
 
 def unique_object(pairs):
@@ -72,12 +76,21 @@ def create_jobs(args):
             try:
                 entries = json.loads(raw)
             except json.JSONDecodeError:
-                bad_suffix = 'RAM!""",'
-                if path != "assets/cheaprd/lang/en_us.json" or raw.count(bad_suffix) != 1:
+                if path == "assets/cheaprd/lang/en_us.json" and raw.count('RAM!""",') == 1:
+                    fixed = raw.replace('RAM!""",', 'RAM!",', 1)
+                    repair = "removed two stray quotes from the render distance tooltip"
+                elif path == "assets/tonsofenchants/lang/en_us.json":
+                    fixed = re.sub(r"(?m)^[ \t]*//[^\r\n]*", "", raw)
+                    repair = "removed full-line JSON comments"
+                elif path == "assets/mowziesmobs/lang/ru_ru.json":
+                    fixed = raw.replace(': Умвути Птица Солнца"', ': "Умвути Птица Солнца"')
+                    for suffix in ('тся будучи в инвентаре."', 'ния кинжала и дротиков."'):
+                        fixed = fixed.replace(suffix + "\r\n", suffix + ",\r\n", 1)
+                    repair = "restored missing punctuation in three Russian entries"
+                else:
                     raise
-                # CheapRD 1.38 has two stray quotes at the end of one tooltip.
-                entries = json.loads(raw.replace(bad_suffix, 'RAM!",', 1))
-                repairs.append(f"{label}: removed two stray quotes from the render distance tooltip")
+                entries = json.loads(fixed)
+                repairs.append(f"{label}: {repair}")
             if not isinstance(entries, dict) or any(not isinstance(v, str) for v in entries.values()):
                 raise ValueError("expected a JSON object with string values")
         except (ValueError, OSError, BadZipFile, RuntimeError) as error:
@@ -191,8 +204,10 @@ def build_pack(args):
         target = dictionaries[namespace, locale]
         for index, (key, source) in enumerate(rows):
             value = result[str(index)]
-            if not isinstance(value, str) or not value.strip():
+            if not isinstance(value, str) or (source.strip() and not value.strip()):
                 raise ValueError(f"{path.name}: empty or invalid translation for {key}")
+            if not source.strip() and value != source:
+                raise ValueError(f"{path.name}: whitespace-only source changed for {key}")
             if TOKENS.findall(source) != TOKENS.findall(value):
                 raise ValueError(f"{path.name}: formatting differs for {key}")
             if key in target:

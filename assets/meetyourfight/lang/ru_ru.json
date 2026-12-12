@@ -1,0 +1,21 @@
+{
+  "block.meetyourfight.bellringer_head": "Голова звонаря",
+  "block.meetyourfight.dame_fortuna_head": "Голова Дамы Фортуны",
+  "block.meetyourfight.rosalyne_head": "Голова Розалин",
+  "block.meetyourfight.rosalyne_head_cracked": "Треснувшая голова Розалин",
+  "block.meetyourfight.swampjaw_head": "Уменьшенный череп Болотной пасти",
+  "item.meetyourfight.depth_star.desc2": "Урон растёт вместе с уроном от атаки",
+  "item.meetyourfight.devils_ante.gear": "Алмаз",
+  "item.meetyourfight.dredged_cannonade": "Дредноутный залп",
+  "item.meetyourfight.dredged_cannonade.desc": "Превращает выпущенные железные пули во взрывные",
+  "item.meetyourfight.dusk_key.gear": "Незерит",
+  "item.meetyourfight.fossil_bait.gear": "Камень или железо",
+  "item.meetyourfight.haunted_bell.gear": "Железо или алмаз",
+  "item.meetyourfight.music_disc_bellringer.desc": "Monkey Warhol — Magnum",
+  "item.meetyourfight.music_disc_fortuna.desc": "PinpinNeon — Place Your Bet ~ Life On Red",
+  "item.meetyourfight.music_disc_rosalyne.desc": "Guifrog — Frog Punch",
+  "item.meetyourfight.music_disc_swampjaw.desc": "Kain Vinosec — Shadows Falling In Lush Forests",
+  "item.meetyourfight.summon.configured": "Урон и/или здоровье настраиваются",
+  "item.meetyourfight.summon.gear": "Рекомендуемое снаряжение: %s",
+  "item.meetyourfight.summon.use": "Расходуется при призыве"
+}

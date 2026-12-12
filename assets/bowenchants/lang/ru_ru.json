@@ -1,0 +1,12 @@
+{
+  "enchantment.bowenchants.enhanced_fast_draw": "Улучшенный быстрый натяг",
+  "enchantment.bowenchants.enhanced_fast_draw.desc": "Значительно сокращает время натяжения лука.",
+  "enchantment.bowenchants.enhanced_power": "Усиленная мощь",
+  "enchantment.bowenchants.enhanced_power.desc": "Значительно увеличивает урон лука.",
+  "enchantment.bowenchants.fast_draw": "Быстрый натяг",
+  "enchantment.bowenchants.fast_draw.desc": "Сокращает время натяжения лука.",
+  "enchantment.bowenchants.machine_draw": "Автоматический выстрел",
+  "enchantment.bowenchants.machine_draw.desc": "Пока удерживаете ПКМ, лук сам выпускает стрелу при полном натяжении.",
+  "enchantment.bowenchants.reality_fracture": "Разлом реальности",
+  "enchantment.bowenchants.reality_fracture.desc": "Сокращает время неуязвимости поражённых целей на 20% за уровень."
+}

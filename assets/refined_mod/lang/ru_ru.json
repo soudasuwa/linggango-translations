@@ -1,0 +1,12 @@
+{
+  "effect.refined_mod.hunters_mark_buff": "Фокус охотника",
+  "effect.refined_mod.hunters_mark_debuff": "Метка охотника",
+  "effect.refined_mod.wolf_timer": "Призванные волки",
+  "effect.refined_mod.wolf_timer.description": "Показывает оставшееся время призыва и их количество",
+  "entity.refined_mod.summoned_wolf": "Призванный волк",
+  "item.refined_mod.flame_tongue_sword": "Пламенный язык",
+  "item.refined_mod.hunters_bow": "Лук охотника",
+  "item.refined_mod.jades_jewel_music_disc": "Музыкальная пластинка",
+  "item.refined_mod.jades_jewel_music_disc.desc": "Zero — Драгоценность Джейд",
+  "item.refined_mod.summer_rain_sword": "Летний дождь"
+}

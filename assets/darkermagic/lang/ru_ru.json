@@ -1,0 +1,20 @@
+{
+  "entity.darkermagic.summoned_sculk_centipede": "Призванная сколковая сороконожка",
+  "entity.darkermagic.summoned_sculk_snapper": "Призванный сколковый щёлкун",
+  "entity.darkermagic.summoned_shattered": "Призванный Расколотый",
+  "entity.darkermagic.summoned_warden": "Призванный Хранитель",
+  "item.darkermagic.mage_journal": "Кодекс Бездны",
+  "item.darkermagic.mage_journal.chapter": "День 1 — ",
+  "item.darkermagic.mage_journal.chapter_1": "Я открыл новое измерение, которого никогда прежде не видел. Когда я вхожу туда, иногда чувствую исходящую от сколка силу. Попробую смешать свою магию со сколком. Его сила невероятна.",
+  "item.darkermagic.mage_journal.chapter_2": "День 6 — ",
+  "item.darkermagic.mage_journal.chapter_2_1": "Каждый день я делаю новые открытия и становлюсь сильнее. Но сколк начал покрывать мою правую руку. Разум твердит, что силы всё ещё мало и нужно больше.",
+  "item.darkermagic.mage_journal.chapter_3": "День 17 — ",
+  "item.darkermagic.mage_journal.chapter_3_1": "Мне удалось значительно усилить магию! Но кажется, я теряю контроль. Сколк покрыл уже половину моего тела и почти добрался до головы. Я не могу управлять телом и случайно вырвал несколько страниц... помогите...",
+  "item.darkermagic.sculk_rod": "Жезл сколка",
+  "item.darkermagic.volume_of_the_deep": "Том глубин",
+  "item.darkermagic.warden_mage_boots": "Ботинки боевого мага Хранителя",
+  "item.darkermagic.warden_mage_chestplate": "Нагрудник боевого мага Хранителя",
+  "item.darkermagic.warden_mage_helmet": "Шлем боевого мага Хранителя",
+  "item.darkermagic.warden_mage_leggings": "Поножи боевого мага Хранителя",
+  "item.darkermagic.whisper_staff": "Шёпот"
+}

@@ -1,0 +1,12 @@
+{
+  "item.gtbcs_spell_lib.gsl_example_crit_staff": "Пример предмета — посох критов",
+  "item.gtbcs_spell_lib.gsl_example_lore_item": "Пример предмета с описанием",
+  "item.gtbcs_spell_lib.painting_spell_lib": "Картина",
+  "item.gtbcs_spell_lib.random_imbue_curio.ex_required.tooltip": "Требуются очки опыта!",
+  "item.gtbcs_spell_lib.spell_imbuing_curio.already_assigned.message": "Нельзя вписать то же эхо с другим заклинанием!",
+  "item.gtbcs_spell_lib.spell_imbuing_curio.not_enough_xp.message": "Недостаточно очков опыта!",
+  "item.gtbcs_spell_lib.spell_imbuing_curio.success": "Заклинание вписано!",
+  "item.gtbcs_spell_lib.treasure_pouch": "Мешочек с сокровищами",
+  "item.gtbcs_spell_lib.treasure_pouch.more": "Ещё +%s",
+  "item.gtbcs_spell_lib.treasure_pouch.open": "[ПКМ, чтобы открыть]"
+}

@@ -1,0 +1,14 @@
+{
+  "item.sophisticatedcore.ender_linker": "Связующий эндер-сундука",
+  "item.sophisticatedcore.ender_linker.tooltip.blank": "ПКМ по совместимому хранилищу или создайте его вместе с ним",
+  "item.sophisticatedcore.ender_linker.tooltip.bound": "ПКМ или создайте вместе с несвязанным совместимым хранилищем, чтобы добавить его",
+  "item.sophisticatedcore.ender_linker.tooltip.linker_pending": "Связано при создании",
+  "item.sophisticatedcore.ender_linker.tooltip.linker_target": "Связано с: %s",
+  "item.sophisticatedcore.stack_upgrade_conversion.tooltip": "ПКМ по установленному улучшению стопок, чтобы преобразовать его",
+  "item.sophisticatedcore.storage.tooltip.fluid_with_capacity": "%s / %s мБ %s",
+  "item.sophisticatedcore.storage.tooltip.fluid_xp": "%s ур. опыта %s",
+  "item.sophisticatedcore.storage.tooltip.fluid_xp_with_capacity": "%s / %s ур. опыта %s",
+  "item.sophisticatedcore.storage.tooltip.linked_storage_endpoint": "Конечная точка связанного хранилища: %s",
+  "item.sophisticatedcore.storage.tooltip.linked_storage_group": "Группа связанного хранилища: %s",
+  "item.sophisticatedcore.xp_bucket": "Ведро опыта"
+}

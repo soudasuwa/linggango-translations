@@ -1,0 +1,10 @@
+{
+  "block.comforts.hammock.missing_rope": "На другом конце тоже должны быть верёвка и гвоздь, чтобы повесить гамак.",
+  "block.comforts.hammock.no_rope": "Гамак нужно повесить на пару верёвок с гвоздями.",
+  "block.comforts.hammock.no_sleep.2": "Спать можно только днём, ночью или во время грозы.",
+  "block.comforts.hammock.no_space": "Для гамака недостаточно места.",
+  "block.comforts.no_sleep": "Это украшение. Здесь нельзя спать.",
+  "item.comforts.hammock.placement.tooltip": "Для размещения требуется %s.",
+  "item.comforts.rope_and_nail.placement.tooltip": "Используется для установки гамаков.",
+  "item.comforts.sleeping_bag.auto_use.tooltip": "Автоматически пытается уснуть.\nЧтобы разместить, используйте предмет, присев."
+}

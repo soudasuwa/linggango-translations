@@ -1,0 +1,16 @@
+{
+  "block.domesticationinnovation.wayward_lantern": "Заблудший фонарь",
+  "enchantment.domesticationinnovation.blazing_protection": "Защита пламени",
+  "enchantment.domesticationinnovation.blazing_protection.desc": "Питомца защищают от урона 2 огненные полосы за уровень. Они отбрасывают атакующих и поджигают их.",
+  "enchantment.domesticationinnovation.healing_aura": "Аура исцеления",
+  "enchantment.domesticationinnovation.healing_aura.desc": "Питомец время от времени лечит хозяина и других питомцев рядом. Уровень усиливает лечение.",
+  "enchantment.domesticationinnovation.immaturity_curse": "Проклятие незрелости",
+  "enchantment.domesticationinnovation.immaturity_curse.desc": "Питомец выглядит и ведёт себя как детёныш, а его урон от атак снижен.",
+  "enchantment.domesticationinnovation.muffled": "Приглушение",
+  "enchantment.domesticationinnovation.muffled.desc": "Питомец не издаёт звуков и вибраций при движении.",
+  "enchantment.domesticationinnovation.rejuvenation": "Омоложение",
+  "enchantment.domesticationinnovation.rejuvenation.desc": "Получив урон, питомец может поглощать сферы опыта, чтобы исцелиться.",
+  "enchantment.domesticationinnovation.tethered_teleport": "Телепортация на привязи",
+  "enchantment.domesticationinnovation.tethered_teleport.desc": "Питомец телепортируется к хозяину, даже между измерениями.",
+  "entity.domesticationinnovation.psychic_wall": "Психическая стена"
+}

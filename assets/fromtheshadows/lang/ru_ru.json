@@ -1,0 +1,16 @@
+{
+  "effect.fromtheshadows.blessing_of_gluttony": "Благословение чревоугодия",
+  "enchantment.fromtheshadows.divinity.desc": "Увеличивает урон по демонам, например Нехемоту.",
+  "enchantment.fromtheshadows.freezing.desc": "Наносит дополнительный урон заморозкой при атаке моба.",
+  "enchantment.fromtheshadows.retribution.desc": "Увеличивает урон по илладжерам, например разбойникам и поборникам.",
+  "item.fromtheshadows.cooked_froglin_leg": "Приготовленная лапка ляголина",
+  "item.fromtheshadows.corrupted_heart": "Искажённое сердце",
+  "item.fromtheshadows.crystallized_dagger": "Кристаллизованный кинжал",
+  "item.fromtheshadows.crystallized_fragment": "Кристаллизованный фрагмент",
+  "item.fromtheshadows.diabolium_boots": "Ботинки диаболиума",
+  "item.fromtheshadows.horn_of_apocalypse": "Рог апокалипсиса",
+  "item.minecraft.lingering_potion.effect.hardshell": "Зелье крепкой кожи длительного действия",
+  "item.minecraft.potion.effect.hardshell": "Зелье крепкой кожи",
+  "item.minecraft.splash_potion.effect.hardshell": "Взрывное зелье крепкой кожи",
+  "item.minecraft.tipped_arrow.effect.hardshell": "Стрела крепкой кожи"
+}

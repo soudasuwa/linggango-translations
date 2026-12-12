@@ -1,0 +1,18 @@
+{
+  "block.libraryferret.fake_diamond_block": "Поддельный алмазный блок",
+  "block.libraryferret.fake_emerald_block": "Поддельный изумрудный блок",
+  "block.libraryferret.fake_gold_block": "Поддельный золотой блок",
+  "block.libraryferret.fake_iron_block": "Поддельный железный блок",
+  "block.libraryferret.fake_netherite_block": "Поддельный незеритовый блок",
+  "block.libraryferret.unbreakable_diamond_beacon": "Несокрушимый алмазный маяк",
+  "block.libraryferret.unbreakable_emerald_beacon": "Несокрушимый изумрудный маяк",
+  "block.libraryferret.unbreakable_gold_beacon": "Несокрушимый золотой маяк",
+  "block.libraryferret.unbreakable_iron_beacon": "Несокрушимый железный маяк",
+  "block.libraryferret.unbreakable_netherite_beacon": "Несокрушимый незеритовый маяк",
+  "effect.libraryferret.unbreakable_curse": "Проклятие A5R1",
+  "item.libraryferret.diamond_coins_jtl": "Алмазная монета",
+  "item.libraryferret.emerald_coins_jtl": "Изумрудная монета",
+  "item.libraryferret.gold_coins_jtl": "Золотая монета",
+  "item.libraryferret.iron_coins_jtl": "Железная монета",
+  "item.libraryferret.netherite_coins_jtl": "Незеритовая монета"
+}

@@ -1,0 +1,18 @@
+{
+  "block.netherexp.ancient_burning_skull_block": "Блок древнего горящего черепа",
+  "block.netherexp.ancient_burning_wither_skull_block": "Блок древнего горящего черепа-иссушителя",
+  "block.netherexp.ancient_campfire": "Древний костёр",
+  "block.netherexp.ancient_candle": "Древняя свеча",
+  "block.netherexp.ancient_fire": "Древний огонь",
+  "block.netherexp.ancient_lantern": "Древний фонарь",
+  "block.netherexp.ancient_skeleton_skull_candle": "Свеча с черепом древнего скелета",
+  "block.netherexp.ancient_torch": "Древний факел",
+  "block.netherexp.ancient_wax_block": "Блок древнего воска",
+  "block.netherexp.haze_block": "Блок дымки",
+  "entity.netherexp.false_carcass": "Ложная туша",
+  "entity.netherexp.shotgun_pellet": "Дробь для дробовика",
+  "item.netherexp.ancient_wax": "Древний воск",
+  "item.netherexp.non_consumable.tooltip": "Артефакт без расхода",
+  "item.netherexp.twisting_helix": "Закрученная спираль",
+  "item.netherexp.weeping_helix": "Плачущая спираль"
+}

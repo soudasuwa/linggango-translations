@@ -1,0 +1,14 @@
+{
+  "block.ars_elemental.manipulation_turret": "Турель манипуляции, наполненная источником",
+  "effect.ars_elemental.mana_shield": "Щит маны",
+  "effect.ars_elemental.mana_shield.description": "Тратит ману, чтобы снижать получаемый урон и давать шанс избежать негативных эффектов.",
+  "effect.ars_elemental.venom": "Отравление",
+  "effect.ars_elemental.venom.description": "Цель отравлена смертельным ядом и получает больше урона от ядовитых спор.",
+  "entity.ars_elemental.dripstone_spike": "Земляной шип",
+  "entity.ars_elemental.ice_spike": "Ледяной шип",
+  "entity.ars_elemental.summon_camel": "Призванный верблюд",
+  "item.ars_elemental.anima_bangle": "Анима-браслет",
+  "item.ars_elemental.manipulation_caster_tome": "Фолиант манипулятора-заклинателя",
+  "item.ars_elemental.summon_bangle": "Браслет призывателя",
+  "item.ars_elemental.thread_summon": "Призыв"
+}

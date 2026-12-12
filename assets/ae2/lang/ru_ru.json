@@ -1,0 +1,20 @@
+{
+  "ae2.emi_integration.category_charger": "Зарядное устройство",
+  "ae2.emi_integration.category_condenser": "Конденсатор",
+  "ae2.emi_integration.category_entropy_manipulator": "Манипулятор энтропии",
+  "ae2.emi_integration.category_inscriber": "Пресс",
+  "block.ae2.crystal_resonance_generator": "Генератор кристального резонанса",
+  "dimension.ae2.spatial_storage": "Пространственное хранилище",
+  "entity.minecraft.villager.ae2.fluix_researcher": "Исследователь флюикса",
+  "gui.ae2.EnergyGenerationCapacity": "Ёмкость генерации: %s",
+  "gui.ae2.NoChannel": "Нет канала",
+  "gui.ae2.SearchTooltipToolTips": "Используйте # для поиска в подсказках (#looting)",
+  "gui.ae2.TransformTypeExplode": "Взорвать",
+  "gui.ae2.TransformTypeThrowInFluid": "Бросить в жидкость: %s",
+  "gui.ae2.units.fe": "FE",
+  "gui.ae2.units.rf": "RF",
+  "gui.tooltips.ae2.InscriberBufferHigh": "Сложить до 64",
+  "gui.tooltips.ae2.InscriberBufferLow": "Сложить до 4",
+  "gui.tooltips.ae2.InscriberBufferSize": "Размер стопки во входном слоте",
+  "waila.ae2.Suppressed": "Подавлено"
+}

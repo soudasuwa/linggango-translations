@@ -1,0 +1,10 @@
+{
+  "block.sanguine_networks.virtual_sacrificer": "Виртуальный жертвователь",
+  "item.sanguine_networks.emptyAltar": "Позиция алтаря крови не задана. Выберите алтарь, прежде чем",
+  "item.sanguine_networks.invalidPos": "Позиция не подходит: %s x, %s y, %s z",
+  "item.sanguine_networks.savedAltar": "Сохранена позиция алтаря крови: %s x, %s y, %s z",
+  "item.sanguine_networks.setSacrificer": "Алтарь крови успешно сохранён в виртуальном жертвователе",
+  "item.sanguine_networks.unavailableAltar": "Сохранённый алтарь крови отсутствует, не загружен или находится в другом измерении",
+  "item.sanguine_networks.wandUse": "Сначала нажмите Shift+ПКМ по алтарю крови, затем Shift+ПКМ по виртуальному жертвователю",
+  "item.sanguine_networks.wrench": "Гаечный ключ"
+}

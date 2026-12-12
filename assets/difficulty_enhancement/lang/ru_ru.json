@@ -1,0 +1,16 @@
+{
+  "effect.difficulty_enhancement.broken_leg": "Перелом ноги",
+  "effect.difficulty_enhancement.broken_leg.description": "Вы двигаетесь вдвое медленнее и вдвое слабее лечитесь. Ещё одно падение заставит вас ползти, пока нога не заживёт.",
+  "effect.difficulty_enhancement.dread": "Ужас",
+  "effect.difficulty_enhancement.tempted_fate": "Искушённая судьба",
+  "item.difficulty_enhancement.forgotten": "???",
+  "item.difficulty_enhancement.forgotten.desc": "Вы забыли, что это такое.",
+  "item.difficulty_enhancement.treasure_bag": "Мешок сокровищ",
+  "item.difficulty_enhancement.treasure_bag.chaos": "Хаос: два броска, возможно, внутри реликвия",
+  "item.difficulty_enhancement.treasure_bag.hint": "ПКМ, чтобы открыть",
+  "item.difficulty_enhancement.treasure_bag.of": "Мешок сокровищ (%s)",
+  "item.difficulty_enhancement.treasure_bag.relic": "В мешке была реликвия: %s",
+  "item.difficulty_enhancement.trophy": "Трофей",
+  "item.difficulty_enhancement.trophy.hint": "Доказательство того, что вы выбрали страдания.",
+  "item.difficulty_enhancement.trophy.of": "Трофей: %s"
+}

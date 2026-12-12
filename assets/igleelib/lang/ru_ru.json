@@ -1,0 +1,16 @@
+{
+  "block.igleelib.blazum_block": "Блок блазема",
+  "block.igleelib.derium_block": "Блок дерия",
+  "block.igleelib.lavium_block": "Блок лавия",
+  "block.igleelib.modium_block": "Блок модия",
+  "item.igleelib.blaze_shard": "Осколок блейза",
+  "item.igleelib.blazum_ingot": "Слиток блазема",
+  "item.igleelib.derium_ingot": "Слиток дерия",
+  "item.igleelib.iglium_upgrade_smithing_template": "Улучшение иглия",
+  "item.igleelib.lavium_ingot": "Слиток лавия",
+  "item.igleelib.modium_ingot": "Слиток модия",
+  "item.igleelib.smithing_template.iglium_upgrade.additions_slot_description": "Добавьте алмаз, плачущий обсидиан, стержень ифрита или осколок блейза",
+  "item.igleelib.smithing_template.iglium_upgrade.applies_to": "Незеритовый слиток",
+  "item.igleelib.smithing_template.iglium_upgrade.base_slot_description": "Добавьте незеритовый слиток",
+  "item.igleelib.smithing_template.iglium_upgrade.ingredients": "Алмаз, плачущий обсидиан, стержень ифрита, осколок блейза"
+}

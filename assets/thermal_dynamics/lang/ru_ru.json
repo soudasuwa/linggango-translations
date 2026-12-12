@@ -1,0 +1,17 @@
+{
+  "block.thermal.ender_tunnel.keyword": "Квантовый тессеракт энтанглопортера",
+  "block.thermal.energy_distributor": "Интерфейс распределения RF",
+  "block.thermal.energy_distributor.keyword": "Передача энергии RF",
+  "block.thermal.energy_duct": "Флюкс-канал",
+  "block.thermal.energy_duct.keyword": "Передача энергии RF",
+  "block.thermal.fluid_distributor": "Интерфейс распределения жидкостей",
+  "block.thermal.fluid_distributor.keyword": "Передача жидкости",
+  "block.thermal.fluid_duct": "Флюид-канал",
+  "block.thermal.fluid_duct.keyword": "Передача энергии RF",
+  "block.thermal.fluid_duct_windowed": "Флюид-канал (с окном)",
+  "block.thermal.item_buffer": "Логистический буфер предметов",
+  "item.thermal.energy_limiter_attachment": "Вложение: ограничитель красного потока",
+  "item.thermal.filter_attachment": "Вложение: фильтр",
+  "item.thermal.servo_attachment": "Вложение: сервопривод",
+  "item.thermal.turbo_servo_attachment": "Вложение: турбосервопривод"
+}

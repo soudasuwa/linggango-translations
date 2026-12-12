@@ -1,0 +1,9 @@
+{
+  "block.procedural_dungeons.blocked_wall": "Перекрытая стена",
+  "block.procedural_dungeons.door_marker": "Маркер двери",
+  "block.procedural_dungeons.dungeon_portal": "Портал подземелья",
+  "block.procedural_dungeons.locked_door": "Запертая дверь",
+  "block.procedural_dungeons.portal_frame": "Рамка портала",
+  "item.procedural_dungeons.dungeon_key": "Ключ от подземелья",
+  "item.procedural_dungeons.exit_scroll": "Свиток выхода"
+}

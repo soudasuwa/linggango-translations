@@ -1,0 +1,14 @@
+{
+  "block.create_new_age.advanced_motor_extension": "Удлинитель продвинутого двигателя",
+  "block.create_new_age.basic_motor_extension": "Удлинитель базового двигателя",
+  "block.create_new_age.copper_wire_block": "Блок медного провода",
+  "block.create_new_age.lamp_post": "Фонарный столб",
+  "block.create_new_age.overcharged_diamond_wire_block": "Блок перегруженного алмазного провода",
+  "block.create_new_age.overcharged_golden_wire_block": "Блок перегруженного золотого провода",
+  "block.create_new_age.overcharged_iron_wire_block": "Блок перегруженного железного провода",
+  "block.create_new_age.street_light": "Уличный фонарь",
+  "effect.create_new_age.radiation_poisoning": "Лучевое отравление",
+  "item.create_new_age.blank_circuit": "Пустая схема",
+  "item.create_new_age.copper_circuit": "Медная схема",
+  "item.create_new_age.incomplete_enchanted_golden_apple": "Незаконченное зачарованное золотое яблоко"
+}

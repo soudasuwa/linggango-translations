@@ -1,0 +1,21 @@
+{
+  "ae2ct.openscreen.plannull": "Ожидание завершения расчёта подтверждения крафта",
+  "ae2ct.screenshot.exception": "Не удалось сделать снимок экрана. Причина: %s",
+  "ae2ct.screenshot.noready": "Снимок экрана ещё не готов. Повторите попытку позже.",
+  "gui.ae2ct.CraftingAmount": "Крафт: %s",
+  "gui.ae2ct.CraftingTreeSettingTitle": "Настройка",
+  "gui.ae2ct.CraftingTreeTitle": "Дерево крафта",
+  "gui.ae2ct.Info": "Сведения:",
+  "gui.ae2ct.InputAmount": "Нужно: %s",
+  "gui.ae2ct.MiddenAmount": "Используется: %s",
+  "gui.ae2ct.MissingAmount": "Не хватает: %s",
+  "gui.ae2ct.OutputAmount": "Крафт: %s",
+  "gui.ae2ct.ScreenShotShowCountCheckbox": "Показывать число на снимке экрана",
+  "gui.ae2ct.Screenshot": "Снимок экрана",
+  "gui.ae2ct.Setting": "Настройка",
+  "gui.ae2ct.ShowMissingOnly": "Показывать только недостающее",
+  "gui.ae2ct.ShowMissingOnlyByDefault": "По умолчанию показывать только недостающее",
+  "gui.ae2ct.ShowTree": "Показать дерево крафта",
+  "gui.ae2ct.StoredAmount": "В хранилище: %s",
+  "gui.ae2ct.UseCompactTreeCheckbox": "Использовать компактное дерево крафта (бета)"
+}

@@ -1,0 +1,15 @@
+{
+  "block.hole_filler_mod.curing_block": "Блок отверждения",
+  "block.hole_filler_mod.hole_filler_block": "Заполнитель ям",
+  "block.hole_filler_mod.hole_filler_block_balanced": "Блок-заполнитель ям (сбалансированный)",
+  "block.hole_filler_mod.hole_filler_block_smart": "Блок-заполнитель ям (умный)",
+  "block.hole_filler_mod.light_block": "Светящийся блок",
+  "item.hole_filler_mod.throwable_hole_filler": "Заполнитель ям",
+  "item.hole_filler_mod.throwable_hole_filler_balanced": "Заполнитель ям — выбор",
+  "item.hole_filler_mod.throwable_hole_filler_balanced_slice": "Заполнитель ям — срез",
+  "item.hole_filler_mod.throwable_hole_filler_dark": "Заполнитель ям — тёмный",
+  "item.hole_filler_mod.throwable_hole_filler_lava": "Заполнитель ям — лава",
+  "item.hole_filler_mod.throwable_hole_filler_light": "Заполнитель ям — светлый",
+  "item.hole_filler_mod.throwable_hole_filler_smart": "Заполнитель ям — умный",
+  "item.hole_filler_mod.throwable_hole_filler_water": "Заполнитель ям — вода"
+}
