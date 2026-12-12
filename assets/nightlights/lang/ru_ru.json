@@ -80,5 +80,6 @@
   "block.nightlights.octopus_purple": "Ночник-осьминог фиолетовый",
   "block.nightlights.octopus_red": "Ночник-осьминог красный",
   "block.nightlights.octopus_white": "Ночник-осьминог белый",
-  "block.nightlights.octopus_yellow": "Ночник-осьминог жёлтый"
+  "block.nightlights.octopus_yellow": "Ночник-осьминог жёлтый",
+  "itemGroup.nightlights.nightlights": "Ночные огни"
 }

@@ -17,5 +17,16 @@
   "item.meetyourfight.music_disc_swampjaw.desc": "Kain Vinosec — Shadows Falling In Lush Forests",
   "item.meetyourfight.summon.configured": "Урон и/или здоровье настраиваются",
   "item.meetyourfight.summon.gear": "Рекомендуемое снаряжение: %s",
-  "item.meetyourfight.summon.use": "Расходуется при призыве"
+  "item.meetyourfight.summon.use": "Расходуется при призыве",
+  "subtitles.meetyourfight.entity.dame_fortuna.card.right": "Верная догадка",
+  "subtitles.meetyourfight.entity.dame_fortuna.card.start": "Вытянута карта",
+  "subtitles.meetyourfight.entity.dame_fortuna.card.wrong": "Неверная догадка",
+  "subtitles.meetyourfight.entity.dame_fortuna.chips.fire": "Фишки вылетают",
+  "subtitles.meetyourfight.entity.dame_fortuna.chips.start": "Появляются фишки",
+  "subtitles.meetyourfight.entity.dame_fortuna.clap": "Хлопок в ладоши",
+  "subtitles.meetyourfight.entity.dame_fortuna.snap": "Щелчок пальцами",
+  "subtitles.meetyourfight.entity.dame_fortuna.spin.start": "Госпожа Фортуна начинает вращаться",
+  "subtitles.meetyourfight.entity.dame_fortuna.spin.stop": "Госпожа Фортуна перестаёт вращаться",
+  "subtitles.meetyourfight.entity.swampjaw.stun": "Болотная Пасть воет",
+  "subtitles.meetyourfight.item.dredged_cannonade.shoot": "Выстрел из пушки"
 }

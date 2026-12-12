@@ -56,5 +56,6 @@
   "block.mgnflowers.white_vine_lotus": "Белый лотос-лиана",
   "block.mgnflowers.winter_aconite": "Зимний аконит",
   "block.mgnflowers.wood_sorrel": "Кислица",
-  "block.mgnflowers.yellow_hyacinth": "Жёлтый гиацинт"
+  "block.mgnflowers.yellow_hyacinth": "Жёлтый гиацинт",
+  "itemGroup.mgnflowers.main_tab": "Цветы MGN"
 }

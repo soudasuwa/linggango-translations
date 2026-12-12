@@ -1,0 +1,12 @@
+{
+  "key.categories.my_favorite_item": "Любимый предмет",
+  "key.my_favorite_item.favorite": "В избранное",
+  "key.my_favorite_item.lock_slot": "Закрепить ячейку (удерживайте и щёлкните)",
+  "subtitles.my_favorite_item.deny": "Действие заблокировано",
+  "subtitles.my_favorite_item.favorite_off": "Предмет убран из избранного",
+  "subtitles.my_favorite_item.favorite_on": "Предмет добавлен в избранное",
+  "subtitles.my_favorite_item.lock": "Ячейка закреплена",
+  "subtitles.my_favorite_item.unlock": "Ячейка откреплена",
+  "tooltip.my_favorite_item.favorited": "★ В избранном",
+  "tooltip.my_favorite_item.favorited.desc": "Нельзя выбросить или быстро переместить"
+}

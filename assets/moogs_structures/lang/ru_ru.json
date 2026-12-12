@@ -1,0 +1,16 @@
+{
+  "moogs_structures.cloth_required.message": "Для экрана настроек Moog’s Structure Lib требуется Cloth Config API. Установите его, чтобы менять настройки в игре.",
+  "moogs_structures.cloth_required.title": "Moog's Structure Lib",
+  "moogs_structures.config.all_of_mod": "Все постройки из %s",
+  "moogs_structures.config.category.replace_vanilla": "Замена обычных построек",
+  "moogs_structures.config.category.structures": "Постройки",
+  "moogs_structures.config.disabled": "Выключено",
+  "moogs_structures.config.enabled": "Включено",
+  "moogs_structures.config.mod_frequency.tooltip": "Частота появления всех построек из %s. При 2x их будет примерно вдвое больше, при 0.5x примерно вдвое меньше.",
+  "moogs_structures.config.preview": "Предпросмотр",
+  "moogs_structures.config.preview.unavailable": "Предпросмотр недоступен. Мод не указал ссылку (mod_slug).",
+  "moogs_structures.config.reload_notice": "Изменения вступят в силу после перезагрузки мира и затронут только новые чанки. Выйдите в главное меню и снова войдите в мир или выполните /reload.",
+  "moogs_structures.config.title": "Moog's Structures",
+  "moogs_structures.config.universal_frequency": "Общая частота",
+  "moogs_structures.config.universal_frequency.tooltip": "Частота появления всех построек Moog. При 2x их будет примерно вдвое больше, при 0.5x примерно вдвое меньше."
+}

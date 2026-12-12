@@ -1,0 +1,4 @@
+{
+  "options.accessibility.menu_background_blurriness": "Размытие фона меню",
+  "options.accessibility.menu_background_blurriness.tooltip": "Меняет степень размытия фона меню. \nПеренесено библиотекой Neo Backports"
+}

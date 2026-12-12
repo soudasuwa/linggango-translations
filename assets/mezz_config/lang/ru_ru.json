@@ -1,0 +1,20 @@
+{
+  "mezz_config.config.defaultValue": "Значение по умолчанию: %s",
+  "mezz_config.config.description": "Описание: %s",
+  "mezz_config.config.fileWatcher": "Отслеживание файлов",
+  "mezz_config.config.fileWatcher.changeSettlingDelayMilliseconds": "Задержка после изменения",
+  "mezz_config.config.fileWatcher.changeSettlingDelayMilliseconds.description": "Время в миллисекундах от последнего события файловой системы до перезагрузки изменённых файлов настроек.",
+  "mezz_config.config.fileWatcher.description": "Управляет автоматическим отслеживанием файлов настроек и задержкой их перезагрузки.",
+  "mezz_config.config.fileWatcher.enabled": "Автоматическое отслеживание файлов",
+  "mezz_config.config.fileWatcher.enabled.description": "Автоматически отслеживает файлы настроек и перезагружает их при изменении вне игры.",
+  "mezz_config.config.fileWatcher.missingDirectoryRetryIntervalMilliseconds": "Интервал повторной проверки отсутствующих папок",
+  "mezz_config.config.fileWatcher.missingDirectoryRetryIntervalMilliseconds.description": "Время в миллисекундах между попытками начать отслеживание папок настроек, которые ещё не существуют.",
+  "mezz_config.config.logging": "Журналирование",
+  "mezz_config.config.logging.description": "Управляет записью диагностических сообщений MezzConfig в журнал.",
+  "mezz_config.config.logging.logUntranslatedKeys": "Записывать непереведённые ключи",
+  "mezz_config.config.logging.logUntranslatedKeys.description": "Записывает в журнал отсутствующие в текущем языке ключи перевода категорий и значений. В среде разработки включено по умолчанию.",
+  "mezz_config.config.name": "Имя: %s",
+  "mezz_config.config.requiresGameRestart": "Для применения требуется перезапуск игры.",
+  "mezz_config.config.requiresWorldRestart": "Для применения требуется перезагрузка мира.",
+  "mezz_config.config.valueValues": "Допустимые значения: %s"
+}
